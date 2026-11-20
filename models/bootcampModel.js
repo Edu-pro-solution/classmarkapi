@@ -37,20 +37,24 @@ const bootcampSchema = new mongoose.Schema(
       enum: ["Onsite", "Online"],
       required: true,
     },
-    courseInterest: {
-      type: [String],
-      enum: [
-        "Web & App Coding",
-        "Robotics & Electronics",
-        "Python Programming",
-        "Graphic Design Basics",
-      ],
-      required: true,
-      validate: {
-        validator: (arr) => Array.isArray(arr) && arr.length > 0,
-        message: "Select at least one course",
-      },
-    },
+   courseInterest: {
+  type: [String],
+  enum: [
+    "Cyber Security",
+    "Web Development",
+    "Mobile App Development",
+    "AI & Automation",
+    "Python Programming",
+    "Data Analysis",
+    "Robotics & Electronics",
+    "Graphic Design",
+  ],
+  required: true,
+  validate: {
+    validator: (arr) => Array.isArray(arr) && arr.length > 0,
+    message: "Select at least one course",
+  },
+},
     experience: {
       type: String,
       enum: ["None", "Beginner", "Intermediate", "Advanced"],
