@@ -1,6 +1,8 @@
 import express from "express";
 import mongoose from "mongoose";
-import User from "../models/userModel.js"; // Replace with your actual model
+import bcryptjs from "bcryptjs"; // use bcryptjs instead if that's what your register controller imports
+import User from "../models/userModel.js";
+import Session from "../models/sessionModel.js"; // adjust this path to your session model
 
 const router = express.Router();
 
@@ -8,59 +10,68 @@ const router = express.Router();
 
 export const createTeacher = async (req, res) => {
   try {
-    // Verify the user role (only "admin" can create teachers)
+    // Only admins can create teachers
     if (req.user.role !== "admin") {
       return res.status(403).json({ message: "Permission denied" });
     }
 
-    // Create a teacher (You may customize this)
+    const { username, email, password, address, phone, sessionId } = req.body;
+
+    if (!sessionId || !mongoose.isValidObjectId(sessionId)) {
+      return res.status(400).json({ message: "A valid sessionId is required" });
+    }
+
+    const session = await Session.findById(sessionId).exec();
+    if (!session) {
+      return res.status(400).json({ message: "Invalid session ID" });
+    }
+
+    const existingUser = await User.findOne({ username }).exec();
+    if (existingUser) {
+      return res.status(400).json({ message: "Username already exists" });
+    }
+
+    const hashedPassword = await bcryptjs.hash(password, 10);
+
     const teacher = new User({
       role: "teacher",
-      username: req.body.username,
-      email: req.body.email,
-      password: req.body.password,
-      address: req.body.address,
-      phone: req.body.phone,
-
-      // subjectTaught: req.body.subjectTaught, // Add other teacher-specific fields
+      username,
+      email,
+      password: hashedPassword,
+      address,
+      phone,
+      session: sessionId,
     });
 
     const createdTeacher = await teacher.save();
-    res.status(201).json(createdTeacher);
-  } catch {
-    res.status(500).json({ message: "Server Error" });
+
+    const safeTeacher = createdTeacher.toObject();
+    delete safeTeacher.password;
+
+    return res.status(201).json(safeTeacher);
+  } catch (error) {
+    console.error("Create teacher error:", error);
+    return res.status(500).json({ message: "Server Error" });
   }
 };
 
-// Get All Teachers (Authenticated Route)
-
-// export const getTeachers = async (req, res) => {
-//   try {
-//     // Verify the user role (only "admin" can get teachers)
-//     // if (req.user.role !== "admin") {
-//     //   return res.status(403).json({ message: "Permission denied" });
-//     // }
-
-//     const teachers = await User.find({ role: "teacher" });
-//     res.status(200).json(teachers);
-//   } catch {
-//     res.status(500).json({ message: "Server Error" });
-//   }
-// };
+// Get All Teachers for a Session (Authenticated Route)
 
 export const getTeachers = async (req, res) => {
-  const { sessionId } = req.params; // Assuming sessionId is passed as a route parameter
+  const { sessionId } = req.params;
 
   try {
-    // Convert sessionId to ObjectId if needed
-    const sessionObjectId = mongoose.Types.ObjectId(sessionId);
+    if (!mongoose.isValidObjectId(sessionId)) {
+      return res.status(400).json({ message: "Invalid session ID" });
+    }
 
-    // Fetch teachers for the specified session
+    const sessionObjectId = new mongoose.Types.ObjectId(sessionId);
+
     const teachers = await User.find({
       role: "teacher",
-      session: sessionObjectId, // Filter teachers by session
+      session: sessionObjectId,
     })
-      .select("username email address phone _id") // Adjust fields as needed
+      .select("username email address phone _id")
       .exec();
 
     if (teachers.length === 0) {
