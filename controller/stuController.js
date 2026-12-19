@@ -19,33 +19,66 @@ export const getStudentsByClass = async (req, res) => {
 };
 // authController.js
 // ... (other imports)
+// export const getStudentsByClassAndSession = async (req, res) => {
+//   const { sessionId, classname } = req.params; // Extract session ID and class name from params
+
+//   try {
+//     // Convert sessionId to ObjectId if needed
+//     const sessionObjectId = mongoose.Types.ObjectId(sessionId);
+
+//     // Find students by class name and session
+//     const students = await User.find({
+//       role: "student",
+//       classname,
+//       session: sessionObjectId, // Ensure the student belongs to the specified session
+//     }).exec();
+
+//     if (!students || students.length === 0) {
+//       return res.status(404).json({
+//         error: "No students found in that class for the specified session",
+//       });
+//     }
+
+//     return res.status(200).json(students);
+//   } catch (error) {
+//     console.error("Error fetching students:", error);
+//     return res.status(500).json({ error: "Failed to get students" });
+//   }
+// };
+const studentsInClass = (sessionId, className) => ({
+  role: "student",
+  $or: [
+    // Enrollment record for that session
+    { enrollments: { $elemMatch: { session: sessionId, classname: className } } },
+    // Legacy students with no enrollment for that session
+    {
+      session: sessionId,
+      enrollments: { $not: { $elemMatch: { session: sessionId } } },
+      classname: className,
+    },
+  ],
+});
+
 export const getStudentsByClassAndSession = async (req, res) => {
-  const { sessionId, classname } = req.params; // Extract session ID and class name from params
+  const { sessionId, classname } = req.params;
 
   try {
-    // Convert sessionId to ObjectId if needed
-    const sessionObjectId = mongoose.Types.ObjectId(sessionId);
-
-    // Find students by class name and session
-    const students = await User.find({
-      role: "student",
-      classname,
-      session: sessionObjectId, // Ensure the student belongs to the specified session
-    }).exec();
-
-    if (!students || students.length === 0) {
-      return res.status(404).json({
-        error: "No students found in that class for the specified session",
-      });
+    if (!mongoose.Types.ObjectId.isValid(sessionId)) {
+      return res.status(400).json({ error: "Invalid session ID" });
     }
+    const sessionObjectId = new mongoose.Types.ObjectId(sessionId);
 
-    return res.status(200).json(students);
+    const students = await User.find(studentsInClass(sessionObjectId, classname))
+      .select("AdmNo studentName address phone email parentsName classname _id")
+      .lean();
+
+    // Report the class as it was in THAT session
+    return res.status(200).json(students.map((s) => ({ ...s, classname })));
   } catch (error) {
     console.error("Error fetching students:", error);
     return res.status(500).json({ error: "Failed to get students" });
   }
 };
-
 export const getStudentById = async (req, res) => {
   const studentId = req.params.id;
 
