@@ -33,7 +33,7 @@ import innovateRoute from "./routes/innovateRoute.js";
 import bootcampRoute from "./routes/bootcampRoute.js";
 import noticeRoute from "./routes/noticeRoute.js";
 import sessionRoute from "./routes/sessionRoute.js";
-
+import pinRoute from "./routes/pinRoute.js";
 import practicePqRoutes from "./routes/practicePqRoutes.js";
 import { getStudentsByClass } from "./controller/authController.js";
 import authenticateUser from "./middleware/authMiddleware.js";
@@ -95,7 +95,7 @@ app.use("/api/", offlineRoute);
 app.use("/api/", attendanceRoute);
 
 app.use("/api/ad", adRoutes);
-
+app.use("/api/pins", pinRoute);
 app.use("/api/ad", adRoutes);
 app.use("/api/", examlistRoute);
 app.use("/api/", jambRoute);

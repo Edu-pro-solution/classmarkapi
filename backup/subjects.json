@@ -1,0 +1,5472 @@
+[
+  {
+    "_id": "652e4112723934957173eb25",
+    "name": "English",
+    "teacher": "652c521d5fe166649f73d202",
+    "classname": "652d8b0199b2e8818a0c3055",
+    "createdAt": "2023-10-17T08:08:50.308Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "652e42b2a1efcc993ecf510c",
+    "name": "Physics",
+    "teacher": "652c521d5fe166649f73d202",
+    "classname": "652d8b0199b2e8818a0c3055",
+    "createdAt": "2023-10-17T08:15:46.188Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "652e42e9a1efcc993ecf5114",
+    "name": "Chemistry",
+    "teacher": "652db26d7c7c888bfe27d754",
+    "classname": "652d8b1d99b2e8818a0c3059",
+    "createdAt": "2023-10-17T08:16:41.259Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "652e66a949b665a3cc284ecf",
+    "name": "Mathe",
+    "teacher": "Hope olaniyi",
+    "classname": "JS1",
+    "createdAt": "2023-10-17T10:49:13.362Z",
+    "updatedAt": "2024-11-24T13:35:38.454Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "652e66bf49b665a3cc284ee2",
+    "name": "Biology",
+    "teacher": "hope olaniyi",
+    "classname": "SS1",
+    "createdAt": "2023-10-17T10:49:35.065Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "652e66c249b665a3cc284ee6",
+    "name": "Biology",
+    "teacher": "hope olaniyi",
+    "classname": "SS1",
+    "createdAt": "2023-10-17T10:49:38.636Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "652e66da49b665a3cc284eea",
+    "name": "Biology",
+    "teacher": "hope olaniyi",
+    "classname": "SS1",
+    "createdAt": "2023-10-17T10:50:02.184Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "65414cee41796116319c285e",
+    "name": "Literature",
+    "teacher": "hope olaniyi",
+    "classname": "SS1",
+    "createdAt": "2023-10-31T18:52:30.099Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "6541711ab241651850b340f7",
+    "name": "English",
+    "teacher": "hope olaniyi",
+    "classname": "SS1",
+    "createdAt": "2023-10-31T21:26:50.654Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "6546a5ac3546af4615cd4339",
+    "name": "physics",
+    "teacher": "joy",
+    "classname": "SS2",
+    "createdAt": "2023-11-04T20:12:28.012Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "654bc3ac2077811ae86df287",
+    "name": "Social Studies",
+    "teacher": "Mr Aroba",
+    "classname": "JS1",
+    "createdAt": "2023-11-08T17:21:48.572Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "654dce8aed3aac2dd4f5d5b7",
+    "name": "English",
+    "teacher": "Mr Aroba",
+    "classname": "SS3",
+    "createdAt": "2023-11-10T06:32:42.895Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "654e92eb7c051455da4a28e1",
+    "name": "Basic Technology",
+    "teacher": "Mr Tunde",
+    "classname": "JS1",
+    "createdAt": "2023-11-10T20:30:35.436Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "654e92ff7c051455da4a28eb",
+    "name": "Basic Science",
+    "teacher": "Mr Dan",
+    "classname": "JS1",
+    "createdAt": "2023-11-10T20:30:55.650Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "654e93127c051455da4a28f5",
+    "name": "Home Economics",
+    "teacher": "joy",
+    "classname": "JS1",
+    "createdAt": "2023-11-10T20:31:14.539Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "654e93327c051455da4a28ff",
+    "name": "Agricultural Science",
+    "teacher": "hope olaniyi",
+    "classname": "JS1",
+    "createdAt": "2023-11-10T20:31:46.707Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "654e93487c051455da4a2909",
+    "name": "Cultural and Creative Art",
+    "teacher": "joy",
+    "classname": "JS1",
+    "createdAt": "2023-11-10T20:32:08.640Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "65549377656f283b2f5fc4fa",
+    "name": "Data Processing",
+    "teacher": "Mr Dan",
+    "classname": "SS3",
+    "createdAt": "2023-11-15T09:46:31.330Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "6558b4f6acf3a413168de074",
+    "name": "Mathematics",
+    "teacher": "Omoniyi",
+    "classname": "SS3",
+    "createdAt": "2023-11-18T12:58:30.111Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "6558dd5c92284f1eafe640cc",
+    "name": "Literature",
+    "teacher": "Propietor",
+    "classname": "SS3",
+    "createdAt": "2023-11-18T15:50:52.074Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "656ff1301031440ef65a7e33",
+    "name": "Physics",
+    "teacher": "Mr Dan",
+    "classname": "SS3",
+    "createdAt": "2023-12-06T03:57:36.361Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "65b6e5fa002ff6002ac9efc3",
+    "name": "Physics",
+    "teacher": "Mr Victor ",
+    "classname": "S.S.1.S",
+    "createdAt": "2024-01-28T23:40:42.077Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "65e349f03c8ee20022db4f37",
+    "name": "READ-A-THON",
+    "teacher": "Mr Praise Odeyemi ",
+    "classname": "S.S.3.S",
+    "createdAt": "2024-03-02T15:46:56.373Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "65f11a8d572c610022dace73",
+    "name": "History ",
+    "teacher": "Mrs Obisesan",
+    "classname": "JS1",
+    "createdAt": "2024-03-13T03:16:29.468Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e4ae1d46cd500226afe6f",
+    "name": "English Studies",
+    "teacher": "Mr Praise Odeyemi ",
+    "classname": "JS1",
+    "createdAt": "2024-04-04T06:38:25.762Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e4b74d46cd500226afea7",
+    "name": "Business Studies",
+    "teacher": "Mrs Alake",
+    "classname": "JS1",
+    "createdAt": "2024-04-04T06:40:52.630Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e4bd4d46cd500226afeb5",
+    "name": "Christian Religious Studies ",
+    "teacher": "Mrs Obisesan",
+    "classname": "JS1",
+    "createdAt": "2024-04-04T06:42:28.932Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e4bffd46cd500226afec2",
+    "name": "Security Education ",
+    "teacher": "Mr Praise Odeyemi ",
+    "classname": "JS1",
+    "createdAt": "2024-04-04T06:43:11.932Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e4c1ed46cd500226afecf",
+    "name": "Music ",
+    "teacher": "Mr Olatimileyin",
+    "classname": "JS1",
+    "createdAt": "2024-04-04T06:43:42.151Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e4c5ed46cd500226afedc",
+    "name": "Yoruba Language ",
+    "teacher": "Mr Seyi",
+    "classname": "JS1",
+    "createdAt": "2024-04-04T06:44:46.618Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e4c78d46cd500226afee0",
+    "name": "French",
+    "teacher": "Mr Praise Odeyemi ",
+    "classname": "JS1",
+    "createdAt": "2024-04-04T06:45:12.924Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e4d70d46cd500226afefb",
+    "name": "Physical and Health Education ",
+    "teacher": "Mrs Alake",
+    "classname": "JS1",
+    "createdAt": "2024-04-04T06:49:20.778Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e4dd9d46cd500226aff10",
+    "name": "Civics",
+    "teacher": "Mrs. Obisesan",
+    "classname": "JS2",
+    "createdAt": "2024-04-04T06:51:05.566Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e4e27d46cd500226aff29",
+    "name": "Mathematics ",
+    "teacher": "Mr Adeleye Olasunkanmi",
+    "classname": "JS2",
+    "createdAt": "2024-04-04T06:52:23.936Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e4f01d46cd500226aff49",
+    "name": "Information Technology ",
+    "teacher": "Miss Precious Osawe",
+    "classname": "JS2",
+    "createdAt": "2024-04-04T06:56:01.042Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e4f16d46cd500226aff51",
+    "name": "Social Studies ",
+    "teacher": "Mrs Alake",
+    "classname": "JS2",
+    "createdAt": "2024-04-04T06:56:22.444Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e4f5ed46cd500226aff5a",
+    "name": "English Studies ",
+    "teacher": "Mr Praise Odeyemi ",
+    "classname": "JS2",
+    "createdAt": "2024-04-04T06:57:34.320Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e4f80d46cd500226aff62",
+    "name": "Basic Technology ",
+    "teacher": "Mr Samuel Olorunsola ",
+    "classname": "JS2",
+    "createdAt": "2024-04-04T06:58:08.436Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e4f91d46cd500226aff66",
+    "name": "Basic Science ",
+    "teacher": "Mr Adeleye Olasunkanmi",
+    "classname": "JS2",
+    "createdAt": "2024-04-04T06:58:25.444Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e4fc2d46cd500226aff6f",
+    "name": "Home Economics",
+    "teacher": "Miss Precious Osawe",
+    "classname": "JS2",
+    "createdAt": "2024-04-04T06:59:14.377Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e5016d46cd500226aff7c",
+    "name": "Agricultural Science ",
+    "teacher": "Mr Adeleye Olasunkanmi",
+    "classname": "JS2",
+    "createdAt": "2024-04-04T07:00:38.882Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e5032d46cd500226aff84",
+    "name": "Cultural and Creative Arts",
+    "teacher": "Miss Precious Osawe",
+    "classname": "JS2",
+    "createdAt": "2024-04-04T07:01:06.452Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e5051d46cd500226aff88",
+    "name": "Physical and Health Education ",
+    "teacher": "Mrs Alake",
+    "classname": "JS2",
+    "createdAt": "2024-04-04T07:01:37.685Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e507ed46cd500226aff8c",
+    "name": "History",
+    "teacher": "Miss Precious Osawe",
+    "classname": "JS2",
+    "createdAt": "2024-04-04T07:02:22.237Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e50b6d46cd500226aff90",
+    "name": "Business Studies ",
+    "teacher": "Mrs Alake",
+    "classname": "JS2",
+    "createdAt": "2024-04-04T07:03:18.810Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e50ebd46cd500226aff94",
+    "name": "Christian Religious Studies ",
+    "teacher": "Mrs Obisesan",
+    "classname": "JS2",
+    "createdAt": "2024-04-04T07:04:11.107Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e5104d46cd500226aff98",
+    "name": "Security Education ",
+    "teacher": "Mr Praise Odeyemi ",
+    "classname": "JS2",
+    "createdAt": "2024-04-04T07:04:36.299Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e511cd46cd500226aff9c",
+    "name": "Music",
+    "teacher": "Mr Olatimileyin",
+    "classname": "JS2",
+    "createdAt": "2024-04-04T07:05:00.949Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e5137d46cd500226affa0",
+    "name": "Yoruba Language ",
+    "teacher": "Mr Seyi",
+    "classname": "JS2",
+    "createdAt": "2024-04-04T07:05:27.302Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e51a0d46cd500226affcd",
+    "name": "Mathematics ",
+    "teacher": "Mr Adeleye Olasunkanmi",
+    "classname": "JS3",
+    "createdAt": "2024-04-04T07:07:12.439Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e51c1d46cd500226affea",
+    "name": "English Studies ",
+    "teacher": "Mr Praise Odeyemi ",
+    "classname": "JS3",
+    "createdAt": "2024-04-04T07:07:45.432Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e51d6d46cd500226affee",
+    "name": "Yoruba Language ",
+    "teacher": "Mr Seyi",
+    "classname": "JS3",
+    "createdAt": "2024-04-04T07:08:06.076Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e51ecd46cd500226afff2",
+    "name": "History",
+    "teacher": "Miss Precious Osawe",
+    "classname": "JS3",
+    "createdAt": "2024-04-04T07:08:28.826Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e521bd46cd500226afffb",
+    "name": "French ",
+    "teacher": "Mr Praise Odeyemi ",
+    "classname": "JS3",
+    "createdAt": "2024-04-04T07:09:15.554Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e523fd46cd500226b0003",
+    "name": "Cultural and Creative Arts ",
+    "teacher": "Miss Precious Osawe",
+    "classname": "JS3",
+    "createdAt": "2024-04-04T07:09:51.985Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e5279d46cd500226b0007",
+    "name": "Basic Science (BST 1)",
+    "teacher": "Mr Adeleye Olasunkanmi",
+    "classname": "JS3",
+    "createdAt": "2024-04-04T07:10:49.451Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e5291d46cd500226b000b",
+    "name": "Basic Technology (BST 2)",
+    "teacher": "Mr Samuel Olorunsola ",
+    "classname": "JS3",
+    "createdAt": "2024-04-04T07:11:13.056Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e52cad46cd500226b000f",
+    "name": "Physical and Health Education (BST 3)",
+    "teacher": "Mrs Alake",
+    "classname": "JS3",
+    "createdAt": "2024-04-04T07:12:10.120Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e5337d46cd500226b0021",
+    "name": "Information Technology (BST 4)",
+    "teacher": "Miss Precious Osawe",
+    "classname": "JS3",
+    "createdAt": "2024-04-04T07:13:59.443Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e535bd46cd500226b0029",
+    "name": "Civic Education (NVE 1)",
+    "teacher": "Mrs Obisesan",
+    "classname": "JS3",
+    "createdAt": "2024-04-04T07:14:35.337Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e718818af95002243a403",
+    "name": "Security Education (NVE 3)",
+    "teacher": "Mr Praise Odeyemi ",
+    "classname": "JS3",
+    "createdAt": "2024-04-04T09:23:20.981Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e71a718af95002243a40b",
+    "name": "Social Studies (NVE 2)",
+    "teacher": "Mrs Alake",
+    "classname": "JS3",
+    "createdAt": "2024-04-04T09:23:51.122Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e71c818af95002243a40f",
+    "name": "Home Economics (PVS 1)",
+    "teacher": "Miss Precious Osawe",
+    "classname": "JS3",
+    "createdAt": "2024-04-04T09:24:24.630Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e71f018af95002243a413",
+    "name": "Agricultural Science (PVS 2)",
+    "teacher": "Miss Precious Osawe",
+    "classname": "JS3",
+    "createdAt": "2024-04-04T09:25:04.426Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e723818af95002243a41c",
+    "name": "Music ",
+    "teacher": "Mr Olatimileyin",
+    "classname": "JS3",
+    "createdAt": "2024-04-04T09:26:16.544Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e725018af95002243a424",
+    "name": "Christian Religious Studies ",
+    "teacher": "Mrs Obisesan",
+    "classname": "JS3",
+    "createdAt": "2024-04-04T09:26:40.557Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e726218af95002243a428",
+    "name": "Business Studies ",
+    "teacher": "Mrs Alake",
+    "classname": "JS3",
+    "createdAt": "2024-04-04T09:26:58.310Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e9cd418af95002243a618",
+    "name": "Mathematics ",
+    "teacher": "Mr Samuel Olorunsola ",
+    "classname": "S.S.1.S",
+    "createdAt": "2024-04-04T12:28:04.149Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e9cfc18af95002243a620",
+    "name": "English Language ",
+    "teacher": "Mr Praise Odeyemi ",
+    "classname": "S.S.1.S",
+    "createdAt": "2024-04-04T12:28:44.017Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e9d4718af95002243a624",
+    "name": "Economics ",
+    "teacher": "Mr Adeleye Olasunkanmi",
+    "classname": "S.S.1.S",
+    "createdAt": "2024-04-04T12:29:59.515Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e9d5718af95002243a62c",
+    "name": "Chemistry ",
+    "teacher": "Mrs Christianah Daramola ",
+    "classname": "S.S.1.S",
+    "createdAt": "2024-04-04T12:30:15.159Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e9d6518af95002243a630",
+    "name": "Biology ",
+    "teacher": "Mrs Christianah Daramola ",
+    "classname": "S.S.1.S",
+    "createdAt": "2024-04-04T12:30:29.510Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e9d7418af95002243a634",
+    "name": "Civic Education ",
+    "teacher": "Miss Precious Osawe",
+    "classname": "S.S.1.S",
+    "createdAt": "2024-04-04T12:30:44.404Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660e9d8418af95002243a638",
+    "name": "Marketing ",
+    "teacher": "Mrs Alake",
+    "classname": "S.S.1.S",
+    "createdAt": "2024-04-04T12:31:00.541Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660ea30418af95002243a6d9",
+    "name": "Information Technology ",
+    "teacher": "Mr Praise Odeyemi ",
+    "classname": "S.S.1.S",
+    "createdAt": "2024-04-04T12:54:28.422Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660ecdc518af95002243ac10",
+    "name": "Mathematics ",
+    "teacher": "Mr Samuel Olorunsola ",
+    "classname": "S.S.1.C",
+    "createdAt": "2024-04-04T15:56:53.538Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660ecdec18af95002243ac17",
+    "name": "English Language ",
+    "teacher": "Mr Praise Odeyemi ",
+    "classname": "S.S.1.C",
+    "createdAt": "2024-04-04T15:57:32.669Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660ece2418af95002243ac26",
+    "name": "Economics ",
+    "teacher": "Mr Adeleye Olasunkanmi",
+    "classname": "S.S.1.C",
+    "createdAt": "2024-04-04T15:58:28.057Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660ecf2b18af95002243ac6e",
+    "name": "Financial Accounting ",
+    "teacher": "Mrs Alake",
+    "classname": "S.S.1.C",
+    "createdAt": "2024-04-04T16:02:51.396Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660ecf3918af95002243ac76",
+    "name": "Commerce",
+    "teacher": "Mrs Alake",
+    "classname": "S.S.1.C",
+    "createdAt": "2024-04-04T16:03:05.259Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660ecf8418af95002243ac8a",
+    "name": "Government ",
+    "teacher": "Mrs Obisesan",
+    "classname": "S.S.1.C",
+    "createdAt": "2024-04-04T16:04:20.838Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660ecf9618af95002243ac8e",
+    "name": "Biology",
+    "teacher": "Mrs Obisesan",
+    "classname": "S.S.1.C",
+    "createdAt": "2024-04-04T16:04:38.738Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660ecfb218af95002243aca0",
+    "name": "Civic Education ",
+    "teacher": "Miss Precious Osawe",
+    "classname": "S.S.1.C",
+    "createdAt": "2024-04-04T16:05:06.347Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660ecfcf18af95002243acbc",
+    "name": "Marketing ",
+    "teacher": "Miss Precious Osawe",
+    "classname": "S.S.1.C",
+    "createdAt": "2024-04-04T16:05:35.029Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660ecfe418af95002243acc2",
+    "name": "Information Technology ",
+    "teacher": "Mr Praise Odeyemi ",
+    "classname": "S.S.1.C",
+    "createdAt": "2024-04-04T16:05:56.642Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660ed05418af95002243acd7",
+    "name": "I.t",
+    "teacher": "Mr Seyi",
+    "classname": "S.S.3.S",
+    "createdAt": "2024-04-04T16:07:48.812Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660ed08c18af95002243acf2",
+    "name": "Commerce",
+    "teacher": "Mrs Alake",
+    "classname": "S.S.3.C",
+    "createdAt": "2024-04-04T16:08:44.006Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660ed17818af95002243ad22",
+    "name": "C.R.S",
+    "teacher": "Mrs Obisesan",
+    "classname": "S.S.3.A",
+    "createdAt": "2024-04-04T16:12:40.331Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660ed19818af95002243ad2e",
+    "name": "Government",
+    "teacher": "Mrs Obisesan",
+    "classname": "S.S.3.A",
+    "createdAt": "2024-04-04T16:13:12.796Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660ed2cb18af95002243ad6b",
+    "name": "Civic Education",
+    "teacher": "Miss Precious Osawe",
+    "classname": "S.S.3.A",
+    "createdAt": "2024-04-04T16:18:19.100Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660ed2db18af95002243ad72",
+    "name": "Economics",
+    "teacher": "Mr Adeleye Olasunkanmi",
+    "classname": "S.S.3.A",
+    "createdAt": "2024-04-04T16:18:35.440Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660ed42918af95002243adb4",
+    "name": "Mathematics ",
+    "teacher": "Mr Samuel Olorunsola ",
+    "classname": "S.S.1.A",
+    "createdAt": "2024-04-04T16:24:09.268Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660ed44918af95002243adbb",
+    "name": "English Language ",
+    "teacher": "Mr Praise Odeyemi ",
+    "classname": "S.S.1.A",
+    "createdAt": "2024-04-04T16:24:41.551Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660ed46418af95002243adbf",
+    "name": "Economics ",
+    "teacher": "Mr Adeleye Olasunkanmi",
+    "classname": "S.S.1.A",
+    "createdAt": "2024-04-04T16:25:08.528Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660ed49118af95002243adc7",
+    "name": "Literature-in-English ",
+    "teacher": "Mr Praise Odeyemi ",
+    "classname": "S.S.1.A",
+    "createdAt": "2024-04-04T16:25:53.860Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660ed4aa18af95002243adcb",
+    "name": "Government ",
+    "teacher": "Mrs Obisesan",
+    "classname": "S.S.1.A",
+    "createdAt": "2024-04-04T16:26:18.734Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660ed4bf18af95002243ae06",
+    "name": "Christian Religious Studies ",
+    "teacher": "Mrs Obisesan",
+    "classname": "S.S.1.A",
+    "createdAt": "2024-04-04T16:26:39.483Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660ed4da18af95002243ae1b",
+    "name": "Civic Education ",
+    "teacher": "Miss Precious Osawe",
+    "classname": "S.S.1.A",
+    "createdAt": "2024-04-04T16:27:06.121Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660ed5d218af95002243ae32",
+    "name": "Marketing ",
+    "teacher": "Miss Precious Osawe",
+    "classname": "S.S.1.A",
+    "createdAt": "2024-04-04T16:31:14.123Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660ed5da18af95002243ae36",
+    "name": "Information Technology ",
+    "teacher": "Mr Praise Odeyemi ",
+    "classname": "S.S.1.A",
+    "createdAt": "2024-04-04T16:31:22.077Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660ed6ee18af95002243ae53",
+    "name": "Biology ",
+    "teacher": "Mrs Christianah Daramola ",
+    "classname": "S.S.1.A",
+    "createdAt": "2024-04-04T16:35:58.375Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660edd7c6aaaa9053fd1647c",
+    "name": "MATHEMATICS",
+    "teacher": "Mr Adeleye Olasunkanmi",
+    "classname": "S.S.1.T",
+    "createdAt": "2024-04-04T17:03:56.575Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660ede1c6aaaa9053fd16489",
+    "name": "Mathematics",
+    "teacher": "Mr Adeleye Olasunkanmi",
+    "classname": "S.S.1.T ",
+    "createdAt": "2024-04-04T17:06:36.130Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660edf636aaaa9053fd164b5",
+    "name": "English",
+    "teacher": "Mr Olatimileyin",
+    "classname": "S.S.1.T",
+    "createdAt": "2024-04-04T17:12:03.741Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660f06bb18af95002243af93",
+    "name": "Christian Religious Studies ",
+    "teacher": "Mrs Obisesan",
+    "classname": "S.S.2.A",
+    "createdAt": "2024-04-04T19:59:55.297Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660f06cd18af95002243af9a",
+    "name": "Government ",
+    "teacher": "Mrs Obisesan",
+    "classname": "S.S.2.A",
+    "createdAt": "2024-04-04T20:00:13.459Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660f06e718af95002243afa2",
+    "name": "Civic Education ",
+    "teacher": "Miss Precious Osawe",
+    "classname": "S.S.2.A",
+    "createdAt": "2024-04-04T20:00:39.587Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660f06fd18af95002243afa6",
+    "name": "Marketing ",
+    "teacher": "Mrs Alake",
+    "classname": "S.S.2.A",
+    "createdAt": "2024-04-04T20:01:01.466Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660f070918af95002243afaa",
+    "name": "Mathematics ",
+    "teacher": "Mr Samuel Olorunsola ",
+    "classname": "S.S.2.A",
+    "createdAt": "2024-04-04T20:01:13.799Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660f120518af95002243afed",
+    "name": "Government ",
+    "teacher": "Mrs Obisesan",
+    "classname": "S.S.2.C",
+    "createdAt": "2024-04-04T20:48:05.289Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660fa3cd18af95002243b3f8",
+    "name": "Mathematics ",
+    "teacher": "Mr Samuel Olorunsola ",
+    "classname": "S.S.2.S",
+    "createdAt": "2024-04-05T07:10:05.344Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660fa3e118af95002243b3ff",
+    "name": "English Language ",
+    "teacher": "Mr Praise Odeyemi ",
+    "classname": "S.S.2.S",
+    "createdAt": "2024-04-05T07:10:25.648Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660fa3ef18af95002243b403",
+    "name": "Economics ",
+    "teacher": "Mr Adeleye Olasunkanmi",
+    "classname": "S.S.2.S",
+    "createdAt": "2024-04-05T07:10:39.926Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660fa40418af95002243b407",
+    "name": "Civic Education ",
+    "teacher": "Miss Precious Osawe",
+    "classname": "S.S.2.S",
+    "createdAt": "2024-04-05T07:11:00.306Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660fa41418af95002243b40b",
+    "name": "Marketing ",
+    "teacher": "Mrs Alake",
+    "classname": "S.S.2.S",
+    "createdAt": "2024-04-05T07:11:16.452Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660fa42518af95002243b40f",
+    "name": "Biology ",
+    "teacher": "Mrs Christianah Daramola ",
+    "classname": "S.S.2.S",
+    "createdAt": "2024-04-05T07:11:33.220Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660fa42f18af95002243b413",
+    "name": "Chemistry ",
+    "teacher": "Mrs Christianah Daramola ",
+    "classname": "S.S.2.S",
+    "createdAt": "2024-04-05T07:11:43.599Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660fa43f18af95002243b417",
+    "name": "Physics ",
+    "teacher": "Mr Samuel Olorunsola ",
+    "classname": "S.S.2.S",
+    "createdAt": "2024-04-05T07:11:59.857Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660fa47518af95002243b41f",
+    "name": "Information Technology ",
+    "teacher": "Mr Praise Odeyemi ",
+    "classname": "S.S.2.S",
+    "createdAt": "2024-04-05T07:12:53.314Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660fa4be18af95002243b42d",
+    "name": "English Language ",
+    "teacher": "Mr Praise Odeyemi ",
+    "classname": "S.S.2.A",
+    "createdAt": "2024-04-05T07:14:06.468Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660fa4d318af95002243b434",
+    "name": "Information Technology ",
+    "teacher": "Mr Praise Odeyemi ",
+    "classname": "S.S.2.A",
+    "createdAt": "2024-04-05T07:14:27.976Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660fa4e718af95002243b438",
+    "name": "Economics ",
+    "teacher": "Mr Adeleye Olasunkanmi",
+    "classname": "S.S.2.A",
+    "createdAt": "2024-04-05T07:14:47.723Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660fa51718af95002243b43c",
+    "name": "Biology ",
+    "teacher": "Mrs Christianah Daramola ",
+    "classname": "S.S.2.C",
+    "createdAt": "2024-04-05T07:15:35.158Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660fa51b18af95002243b440",
+    "name": "Biology ",
+    "teacher": "Mrs Christianah Daramola ",
+    "classname": "S.S.2.A",
+    "createdAt": "2024-04-05T07:15:39.804Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660fa54c18af95002243b44c",
+    "name": "Visual Arts",
+    "teacher": "Mr Praise Odeyemi ",
+    "classname": "S.S.2.A",
+    "createdAt": "2024-04-05T07:16:28.215Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660fad6118af95002243b4cc",
+    "name": "English Language ",
+    "teacher": "Mr Praise Odeyemi ",
+    "classname": "S.S.2.C",
+    "createdAt": "2024-04-05T07:50:57.821Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660fad6e18af95002243b4d3",
+    "name": "Mathematics ",
+    "teacher": "Mr Samuel Olorunsola ",
+    "classname": "S.S.2.C",
+    "createdAt": "2024-04-05T07:51:10.814Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660fad7d18af95002243b4d7",
+    "name": "Information Technology ",
+    "teacher": "Mr Praise Odeyemi ",
+    "classname": "S.S.2.C",
+    "createdAt": "2024-04-05T07:51:25.151Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660fad9218af95002243b4db",
+    "name": "Economics ",
+    "teacher": "Mr Adeleye Olasunkanmi",
+    "classname": "S.S.2.C",
+    "createdAt": "2024-04-05T07:51:46.119Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660fae2018af95002243b4fc",
+    "name": "Civic Education ",
+    "teacher": "Miss Precious Osawe",
+    "classname": "S.S.2.C",
+    "createdAt": "2024-04-05T07:54:08.135Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660fae6018af95002243b500",
+    "name": "Marketing ",
+    "teacher": "Mrs Alake",
+    "classname": "S.S.2.C",
+    "createdAt": "2024-04-05T07:55:12.148Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660fb06618af95002243b518",
+    "name": "Commerce ",
+    "teacher": "Miss Precious Osawe",
+    "classname": "S.S.2.C",
+    "createdAt": "2024-04-05T08:03:50.793Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660fb07718af95002243b520",
+    "name": "Financial Accounting ",
+    "teacher": "Mrs Alake",
+    "classname": "S.S.2.C",
+    "createdAt": "2024-04-05T08:04:07.007Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660fb17b18af95002243b54d",
+    "name": "Mathematics ",
+    "teacher": "Mr Samuel Olorunsola ",
+    "classname": "S.S.3.A",
+    "createdAt": "2024-04-05T08:08:27.991Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660fb18918af95002243b554",
+    "name": "English Language ",
+    "teacher": "Mr Praise Odeyemi ",
+    "classname": "S.S.3.A",
+    "createdAt": "2024-04-05T08:08:41.007Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660fb19718af95002243b558",
+    "name": "Information Technology ",
+    "teacher": "Mr Praise Odeyemi ",
+    "classname": "S.S.3.A",
+    "createdAt": "2024-04-05T08:08:55.666Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "660fb1ac18af95002243b55c",
+    "name": "Literature-in-English ",
+    "teacher": "Mr Praise Odeyemi ",
+    "classname": "S.S.3.A",
+    "createdAt": "2024-04-05T08:09:16.880Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "6611dd53cc49ce0022202183",
+    "name": "Literature-in-English",
+    "teacher": "Mr Praise Odeyemi ",
+    "classname": "S.S.2.A",
+    "createdAt": "2024-04-06T23:40:03.469Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "6611e9d8cc49ce0022202221",
+    "name": "Technical/Engineering Drawing",
+    "teacher": "Mr Samuel Olorunsola ",
+    "classname": "S.S.1.S",
+    "createdAt": "2024-04-07T00:33:28.656Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "664a2ce12bd511002244b3a3",
+    "name": "Civic",
+    "teacher": "Mrs Obisesan",
+    "classname": "JS1",
+    "createdAt": "2024-05-19T16:46:25.702Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "66709217f828830022b29a1e",
+    "name": "German Studies",
+    "teacher": "Hope",
+    "classname": "S.S.2.A",
+    "createdAt": "2024-06-17T19:44:23.684Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "66709229f828830022b29a22",
+    "name": "German Studies",
+    "teacher": "Hope",
+    "classname": "S.S.2.A",
+    "createdAt": "2024-06-17T19:44:41.435Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "6670924cf828830022b29a26",
+    "name": "German Studies",
+    "teacher": "Hope",
+    "classname": "S.S.2.A",
+    "createdAt": "2024-06-17T19:45:16.011Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "6670924df828830022b29a2a",
+    "name": "German Studies",
+    "teacher": "Hope",
+    "classname": "S.S.2.A",
+    "createdAt": "2024-06-17T19:45:17.122Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "6670927ef828830022b29a3a",
+    "name": " german studies",
+    "teacher": "Hope",
+    "classname": "S.S.2.C",
+    "createdAt": "2024-06-17T19:46:06.143Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "66709345f828830022b29a4d",
+    "name": "German Studies",
+    "teacher": "Mrs Alake",
+    "classname": "S.S.3.A",
+    "createdAt": "2024-06-17T19:49:25.755Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "66709348f828830022b29a51",
+    "name": "German Studies",
+    "teacher": "Mrs Alake",
+    "classname": "S.S.3.A",
+    "createdAt": "2024-06-17T19:49:28.939Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "6670935af828830022b29a55",
+    "name": "German Studies",
+    "teacher": "Mrs Alake",
+    "classname": "S.S.3.A",
+    "createdAt": "2024-06-17T19:49:46.369Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "6696c5fa1eb3c6387f7f998d",
+    "name": "physics",
+    "teacher": "Mrs Alake",
+    "classname": "JS1",
+    "createdAt": "2024-07-16T19:11:54.119Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "66b4c0235398430009c33561",
+    "name": "Introduction to technology",
+    "teacher": "Mr Seyi",
+    "classname": "JS1",
+    "createdAt": "2024-08-08T12:54:59.046Z",
+    "updatedAt": "2024-09-07T02:59:40.272Z",
+    "__v": 0,
+    "session": "66d053a44a7bd0c8cd84fa00"
+  },
+  {
+    "_id": "6725363c8fc7e7000309de17",
+    "name": "English Studies ",
+    "teacher": "Mr Eyioko David",
+    "classname": "JS1",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-11-01T20:12:44.280Z",
+    "updatedAt": "2024-11-01T20:12:44.280Z",
+    "__v": 0
+  },
+  {
+    "_id": "67432b867292ae00033db910",
+    "name": "fisheries",
+    "teacher": "Mr Seyi",
+    "classname": "JS1",
+    "session": "66d053a44a7bd0c8cd84fa00",
+    "createdAt": "2024-11-24T13:35:02.174Z",
+    "updatedAt": "2024-11-24T13:35:02.174Z",
+    "__v": 0
+  },
+  {
+    "_id": "67547fc7fe91040003e722d6",
+    "name": "Basic Science ",
+    "teacher": "Miss Ali Shekinat",
+    "classname": "JS1",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-07T17:03:03.182Z",
+    "updatedAt": "2024-12-07T17:03:03.182Z",
+    "__v": 0
+  },
+  {
+    "_id": "67547ff9fe91040003e722e3",
+    "name": "Christian Religious Studies ",
+    "teacher": "Mrs Obisesan",
+    "classname": "JS1",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-07T17:03:53.316Z",
+    "updatedAt": "2024-12-07T17:03:53.316Z",
+    "__v": 0
+  },
+  {
+    "_id": "67548011fe91040003e722e8",
+    "name": "Civic Education ",
+    "teacher": "Mrs Ochefu",
+    "classname": "JS1",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-07T17:04:17.770Z",
+    "updatedAt": "2024-12-07T17:04:17.770Z",
+    "__v": 0
+  },
+  {
+    "_id": "67548023fe91040003e722ed",
+    "name": "Security Education ",
+    "teacher": "Mrs Ochefu",
+    "classname": "JS1",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-07T17:04:35.010Z",
+    "updatedAt": "2024-12-07T17:04:35.010Z",
+    "__v": 0
+  },
+  {
+    "_id": "67548033fe91040003e722f2",
+    "name": "Music ",
+    "teacher": "Mr Olatimileyin",
+    "classname": "JS1",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-07T17:04:51.996Z",
+    "updatedAt": "2024-12-07T17:04:51.996Z",
+    "__v": 0
+  },
+  {
+    "_id": "67548049fe91040003e722f7",
+    "name": "French ",
+    "teacher": "Mr Eyioko David",
+    "classname": "JS1",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-07T17:05:13.024Z",
+    "updatedAt": "2024-12-07T17:05:13.024Z",
+    "__v": 0
+  },
+  {
+    "_id": "6754805ffe91040003e72303",
+    "name": "Home Economics ",
+    "teacher": "Mrs Ochefu",
+    "classname": "JS1",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-07T17:05:35.982Z",
+    "updatedAt": "2024-12-07T17:05:35.982Z",
+    "__v": 0
+  },
+  {
+    "_id": "675481397f95cf000352a61b",
+    "name": "Agric Science ",
+    "teacher": "Miss Ali Shekinat",
+    "classname": "JS1",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-07T17:09:13.455Z",
+    "updatedAt": "2024-12-07T17:09:13.455Z",
+    "__v": 0
+  },
+  {
+    "_id": "675481667f95cf000352a620",
+    "name": "Social Studies ",
+    "teacher": "Mrs Ochefu",
+    "classname": "JS1",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-07T17:09:58.226Z",
+    "updatedAt": "2024-12-07T17:09:58.226Z",
+    "__v": 0
+  },
+  {
+    "_id": "67569c976473260003a78fe2",
+    "name": "Yoruba",
+    "teacher": "Hope",
+    "classname": "JS1",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-09T07:30:31.147Z",
+    "updatedAt": "2024-12-09T07:30:31.147Z",
+    "__v": 0
+  },
+  {
+    "_id": "67569ca06473260003a78fe7",
+    "name": "Yoruba",
+    "teacher": "Hope",
+    "classname": "JS2",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-09T07:30:40.224Z",
+    "updatedAt": "2024-12-09T07:30:40.224Z",
+    "__v": 0
+  },
+  {
+    "_id": "67569ce56473260003a78ff6",
+    "name": "Physical and Health Education ",
+    "teacher": "Mr Aka Moses",
+    "classname": "JS3",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-09T07:31:49.314Z",
+    "updatedAt": "2024-12-09T07:31:49.314Z",
+    "__v": 0
+  },
+  {
+    "_id": "67569cf76473260003a78ffb",
+    "name": "Business Studies ",
+    "teacher": "Mr Echere Leonard",
+    "classname": "JS3",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-09T07:32:07.219Z",
+    "updatedAt": "2024-12-09T07:32:07.219Z",
+    "__v": 0
+  },
+  {
+    "_id": "67569cff6473260003a79000",
+    "name": "Business Studies ",
+    "teacher": "Mr Echere Leonard",
+    "classname": "JS2",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-09T07:32:15.160Z",
+    "updatedAt": "2024-12-09T07:32:15.160Z",
+    "__v": 0
+  },
+  {
+    "_id": "67569d096473260003a79005",
+    "name": "Business Studies ",
+    "teacher": "Mr Echere Leonard",
+    "classname": "JS1",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-09T07:32:25.180Z",
+    "updatedAt": "2024-12-09T07:32:25.180Z",
+    "__v": 0
+  },
+  {
+    "_id": "67596c0676b1300003ca0502",
+    "name": "Civic Education ",
+    "teacher": "Mrs Obisesan",
+    "classname": "JS2",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-11T10:40:06.383Z",
+    "updatedAt": "2024-12-11T10:40:06.383Z",
+    "__v": 0
+  },
+  {
+    "_id": "67596c849f996900031bb6b9",
+    "name": "Christian Religious Studies ",
+    "teacher": "Mrs Obisesan",
+    "classname": "JS2",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-11T10:42:12.351Z",
+    "updatedAt": "2024-12-11T10:42:12.351Z",
+    "__v": 0
+  },
+  {
+    "_id": "6759725d19ce500003dc6d3a",
+    "name": "Civic Education ",
+    "teacher": "Mrs Obisesan",
+    "classname": "JS3",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-11T11:07:09.371Z",
+    "updatedAt": "2024-12-11T11:07:09.371Z",
+    "__v": 0
+  },
+  {
+    "_id": "6759729019ce500003dc6d93",
+    "name": "Christian Religious Studies ",
+    "teacher": "Mrs Obisesan",
+    "classname": "JS3",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-11T11:08:00.130Z",
+    "updatedAt": "2024-12-11T11:08:00.130Z",
+    "__v": 0
+  },
+  {
+    "_id": "675972e819ce500003dc6d98",
+    "name": "Christian Religious Studies ",
+    "teacher": "Mrs Obisesan",
+    "classname": "S.S.1.A",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-11T11:09:28.201Z",
+    "updatedAt": "2024-12-11T11:09:28.201Z",
+    "__v": 0
+  },
+  {
+    "_id": "67597cad524ba40003f1ddb8",
+    "name": "Government ",
+    "teacher": "Mrs Obisesan",
+    "classname": "S.S.1.A",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-11T11:51:09.540Z",
+    "updatedAt": "2024-12-11T11:51:09.540Z",
+    "__v": 0
+  },
+  {
+    "_id": "67597d0ad1cefc000347cd97",
+    "name": "Government ",
+    "teacher": "Mrs Obisesan",
+    "classname": "S.S.2.A",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-11T11:52:42.613Z",
+    "updatedAt": "2024-12-11T11:52:42.613Z",
+    "__v": 0
+  },
+  {
+    "_id": "67597d49524ba40003f1ddca",
+    "name": "Christian Religious Studies ",
+    "teacher": "Mrs Obisesan",
+    "classname": "S.S.2.A",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-11T11:53:45.093Z",
+    "updatedAt": "2024-12-11T11:53:45.093Z",
+    "__v": 0
+  },
+  {
+    "_id": "6759dc8fbf68610003ff4a19",
+    "name": "History",
+    "teacher": "Miss Osawe Precious ",
+    "classname": "JS3",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-11T18:40:15.707Z",
+    "updatedAt": "2024-12-11T18:40:15.707Z",
+    "__v": 0
+  },
+  {
+    "_id": "6759dcc5e1ac54000323ce5d",
+    "name": "Home Economics",
+    "teacher": "Mrs Ochefu",
+    "classname": "JS2",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-11T18:41:09.355Z",
+    "updatedAt": "2024-12-11T18:41:09.355Z",
+    "__v": 0
+  },
+  {
+    "_id": "6759dcd3e1ac54000323ce63",
+    "name": "Home Economics",
+    "teacher": "Mrs Ochefu",
+    "classname": "JS3",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-11T18:41:23.744Z",
+    "updatedAt": "2024-12-11T18:41:23.744Z",
+    "__v": 0
+  },
+  {
+    "_id": "6759dcefe1ac54000323ce69",
+    "name": "Cultural and Creative Arts",
+    "teacher": "Miss Osawe Precious ",
+    "classname": "JS3",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-11T18:41:51.012Z",
+    "updatedAt": "2024-12-11T18:41:51.012Z",
+    "__v": 0
+  },
+  {
+    "_id": "6759dd22ae4a440003473bb0",
+    "name": "Social Studies",
+    "teacher": "Mrs Ochefu",
+    "classname": "JS2",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-11T18:42:42.836Z",
+    "updatedAt": "2024-12-11T18:42:42.836Z",
+    "__v": 0
+  },
+  {
+    "_id": "6759dd2cae4a440003473bb5",
+    "name": "Social Studies",
+    "teacher": "Mrs Ochefu",
+    "classname": "JS3",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-11T18:42:52.181Z",
+    "updatedAt": "2024-12-11T18:42:52.181Z",
+    "__v": 0
+  },
+  {
+    "_id": "6759dd3eae4a440003473bba",
+    "name": "Civic Education",
+    "teacher": "Mrs Ochefu",
+    "classname": "JS3",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-11T18:43:10.297Z",
+    "updatedAt": "2024-12-11T18:43:10.297Z",
+    "__v": 0
+  },
+  {
+    "_id": "6759dd5bae4a440003473bc4",
+    "name": "Security Education",
+    "teacher": "Mrs Ochefu",
+    "classname": "JS2",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-11T18:43:39.248Z",
+    "updatedAt": "2024-12-11T18:43:39.248Z",
+    "__v": 0
+  },
+  {
+    "_id": "6759dd61ae4a440003473bc9",
+    "name": "Security Education",
+    "teacher": "Mrs Ochefu",
+    "classname": "JS3",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-11T18:43:45.378Z",
+    "updatedAt": "2024-12-11T18:43:45.378Z",
+    "__v": 0
+  },
+  {
+    "_id": "6759ddc2ae4a440003473bd1",
+    "name": "Information Technology",
+    "teacher": "Mr Aka Moses",
+    "classname": "JS3",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-11T18:45:22.494Z",
+    "updatedAt": "2024-12-11T18:45:22.494Z",
+    "__v": 0
+  },
+  {
+    "_id": "6759ddf2c8a28b0003868a4a",
+    "name": "Physical and Health Education",
+    "teacher": "Mr Aka Moses",
+    "classname": "JS3",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-11T18:46:10.375Z",
+    "updatedAt": "2024-12-11T18:46:10.375Z",
+    "__v": 0
+  },
+  {
+    "_id": "6759de11c8a28b0003868a54",
+    "name": "Basic Science",
+    "teacher": "Miss Ali Shekinat",
+    "classname": "JS2",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-11T18:46:41.064Z",
+    "updatedAt": "2024-12-11T18:46:41.064Z",
+    "__v": 0
+  },
+  {
+    "_id": "6759de1ac8a28b0003868a59",
+    "name": "Basic Science",
+    "teacher": "Miss Ali Shekinat",
+    "classname": "JS3",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-11T18:46:50.262Z",
+    "updatedAt": "2024-12-11T18:46:50.262Z",
+    "__v": 0
+  },
+  {
+    "_id": "6759de29c8a28b0003868a60",
+    "name": "Agric Science",
+    "teacher": "Miss Ali Shekinat",
+    "classname": "JS3",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-11T18:47:05.127Z",
+    "updatedAt": "2024-12-11T18:47:05.127Z",
+    "__v": 0
+  },
+  {
+    "_id": "6759de2ec8a28b0003868a65",
+    "name": "Agric Science",
+    "teacher": "Miss Ali Shekinat",
+    "classname": "JS2",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-11T18:47:10.786Z",
+    "updatedAt": "2024-12-11T18:47:10.786Z",
+    "__v": 0
+  },
+  {
+    "_id": "6759de51c8a28b0003868a6a",
+    "name": "Music",
+    "teacher": "Mr Olatimileyin",
+    "classname": "JS2",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-11T18:47:45.097Z",
+    "updatedAt": "2024-12-11T18:47:45.097Z",
+    "__v": 0
+  },
+  {
+    "_id": "6759de58c8a28b0003868a6f",
+    "name": "Music",
+    "teacher": "Mr Olatimileyin",
+    "classname": "JS3",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-11T18:47:52.756Z",
+    "updatedAt": "2024-12-11T18:47:52.756Z",
+    "__v": 0
+  },
+  {
+    "_id": "6759de73c8a28b0003868a74",
+    "name": "Business Studies",
+    "teacher": "Mr Echere Leonard",
+    "classname": "JS3",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-11T18:48:19.170Z",
+    "updatedAt": "2024-12-11T18:48:19.170Z",
+    "__v": 0
+  },
+  {
+    "_id": "6759df2b00b30a0003295f7c",
+    "name": "English Studies",
+    "teacher": "Mr Eyioko David",
+    "classname": "JS2",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-11T18:51:23.927Z",
+    "updatedAt": "2024-12-11T18:51:23.927Z",
+    "__v": 0
+  },
+  {
+    "_id": "6759df3200b30a0003295f81",
+    "name": "English Studies",
+    "teacher": "Mr Eyioko David",
+    "classname": "JS3",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-11T18:51:30.968Z",
+    "updatedAt": "2024-12-11T18:51:30.968Z",
+    "__v": 0
+  },
+  {
+    "_id": "6759df4200b30a0003295f86",
+    "name": "French Language",
+    "teacher": "Mr Eyioko David",
+    "classname": "JS3",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-11T18:51:46.427Z",
+    "updatedAt": "2024-12-11T18:51:46.427Z",
+    "__v": 0
+  },
+  {
+    "_id": "6759df4a00b30a0003295f8b",
+    "name": "French Language",
+    "teacher": "Mr Eyioko David",
+    "classname": "JS2",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-11T18:51:54.434Z",
+    "updatedAt": "2024-12-11T18:51:54.434Z",
+    "__v": 0
+  },
+  {
+    "_id": "675a9e9f6bafce0003a9b0bd",
+    "name": "Commerce ",
+    "teacher": "Miss Osawe Precious ",
+    "classname": "S.S.1.C",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T08:28:15.203Z",
+    "updatedAt": "2024-12-12T08:28:15.203Z",
+    "__v": 0
+  },
+  {
+    "_id": "675a9eb46bafce0003a9b0c1",
+    "name": "Commerce ",
+    "teacher": "Miss Osawe Precious ",
+    "classname": "S.S.2.C",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T08:28:36.797Z",
+    "updatedAt": "2024-12-12T08:28:36.797Z",
+    "__v": 0
+  },
+  {
+    "_id": "675a9f20f95bab000332dbf7",
+    "name": "Commerce ",
+    "teacher": "Miss Osawe Precious ",
+    "classname": "S.S.3.C",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T08:30:24.606Z",
+    "updatedAt": "2024-12-12T08:30:24.606Z",
+    "__v": 0
+  },
+  {
+    "_id": "675a9f40f95bab000332dbfe",
+    "name": "Government ",
+    "teacher": "Mrs Obisesan",
+    "classname": "S.S.3.C",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T08:30:56.838Z",
+    "updatedAt": "2024-12-12T08:30:56.838Z",
+    "__v": 0
+  },
+  {
+    "_id": "675a9f6239529e0003c052d7",
+    "name": "Government ",
+    "teacher": "Mrs Obisesan",
+    "classname": "S.S.2.C",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T08:31:30.595Z",
+    "updatedAt": "2024-12-12T08:31:30.595Z",
+    "__v": 0
+  },
+  {
+    "_id": "675a9f6f39529e0003c052dc",
+    "name": "Government ",
+    "teacher": "Mrs Obisesan",
+    "classname": "S.S.1.C",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T08:31:43.266Z",
+    "updatedAt": "2024-12-12T08:31:43.266Z",
+    "__v": 0
+  },
+  {
+    "_id": "675adcb94c93f5000331c55e",
+    "name": "Economics",
+    "teacher": "Mr Adeleye Olasunkanmi",
+    "classname": "S.S.1.A",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T12:53:13.016Z",
+    "updatedAt": "2024-12-12T12:53:13.016Z",
+    "__v": 0
+  },
+  {
+    "_id": "675add3463a22c0003a3f05e",
+    "name": "Economics ",
+    "teacher": "Mr Adeleye Olasunkanmi",
+    "classname": "S.S.1.S",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T12:55:16.895Z",
+    "updatedAt": "2024-12-12T12:55:16.895Z",
+    "__v": 0
+  },
+  {
+    "_id": "675add4363a22c0003a3f068",
+    "name": "Economics ",
+    "teacher": "Mr Adeleye Olasunkanmi",
+    "classname": "S.S.1.C",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T12:55:31.357Z",
+    "updatedAt": "2024-12-12T12:55:31.357Z",
+    "__v": 0
+  },
+  {
+    "_id": "675add4b63a22c0003a3f06d",
+    "name": "Economics ",
+    "teacher": "Mr Adeleye Olasunkanmi",
+    "classname": "S.S.2.C",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T12:55:39.019Z",
+    "updatedAt": "2024-12-12T12:55:39.019Z",
+    "__v": 0
+  },
+  {
+    "_id": "675add5f63a22c0003a3f07c",
+    "name": "Economics ",
+    "teacher": "Mr Adeleye Olasunkanmi",
+    "classname": "S.S.3.A",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T12:55:59.983Z",
+    "updatedAt": "2024-12-12T12:55:59.983Z",
+    "__v": 0
+  },
+  {
+    "_id": "675add9863a22c0003a3f090",
+    "name": "Mathematics ",
+    "teacher": "Mr Samuel Olorunsola ",
+    "classname": "S.S.1.C",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T12:56:56.700Z",
+    "updatedAt": "2024-12-12T12:56:56.700Z",
+    "__v": 0
+  },
+  {
+    "_id": "675add9f63a22c0003a3f095",
+    "name": "Mathematics ",
+    "teacher": "Mr Samuel Olorunsola ",
+    "classname": "S.S.2.C",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T12:57:03.322Z",
+    "updatedAt": "2024-12-12T12:57:03.322Z",
+    "__v": 0
+  },
+  {
+    "_id": "675adda663a22c0003a3f09a",
+    "name": "Mathematics ",
+    "teacher": "Mr Samuel Olorunsola ",
+    "classname": "S.S.2.S",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T12:57:10.502Z",
+    "updatedAt": "2024-12-12T12:57:10.502Z",
+    "__v": 0
+  },
+  {
+    "_id": "675addaf63a22c0003a3f09f",
+    "name": "Mathematics ",
+    "teacher": "Mr Samuel Olorunsola ",
+    "classname": "S.S.2.A",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T12:57:19.842Z",
+    "updatedAt": "2024-12-12T12:57:19.842Z",
+    "__v": 0
+  },
+  {
+    "_id": "675adf815a85ec00099bc376",
+    "name": "Biology",
+    "teacher": "Mrs Christianah Daramola ",
+    "classname": "S.S.1.A",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:05:05.038Z",
+    "updatedAt": "2024-12-12T13:05:05.038Z",
+    "__v": 0
+  },
+  {
+    "_id": "675adf885a85ec00099bc37b",
+    "name": "Biology",
+    "teacher": "Mrs Christianah Daramola ",
+    "classname": "S.S.1.S",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:05:12.628Z",
+    "updatedAt": "2024-12-12T13:05:12.628Z",
+    "__v": 0
+  },
+  {
+    "_id": "675adf8e5a85ec00099bc380",
+    "name": "Biology",
+    "teacher": "Mrs Christianah Daramola ",
+    "classname": "S.S.1.C",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:05:18.451Z",
+    "updatedAt": "2024-12-12T13:05:18.451Z",
+    "__v": 0
+  },
+  {
+    "_id": "675adf955a85ec00099bc385",
+    "name": "Biology",
+    "teacher": "Mrs Christianah Daramola ",
+    "classname": "S.S.2.C",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:05:25.634Z",
+    "updatedAt": "2024-12-12T13:05:25.634Z",
+    "__v": 0
+  },
+  {
+    "_id": "675adf9e5a85ec00099bc38a",
+    "name": "Biology",
+    "teacher": "Mrs Christianah Daramola ",
+    "classname": "S.S.2.S",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:05:34.675Z",
+    "updatedAt": "2024-12-12T13:05:34.675Z",
+    "__v": 0
+  },
+  {
+    "_id": "675adfa55a85ec00099bc38f",
+    "name": "Biology",
+    "teacher": "Mrs Christianah Daramola ",
+    "classname": "S.S.2.A",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:05:41.335Z",
+    "updatedAt": "2024-12-12T13:05:41.335Z",
+    "__v": 0
+  },
+  {
+    "_id": "675adfba5a85ec00099bc399",
+    "name": "Biology",
+    "teacher": "Mrs Christianah Daramola ",
+    "classname": "S.S.3.S",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:06:02.857Z",
+    "updatedAt": "2024-12-12T13:06:02.857Z",
+    "__v": 0
+  },
+  {
+    "_id": "675adfc45a85ec00099bc39e",
+    "name": "Biology",
+    "teacher": "Mrs Christianah Daramola ",
+    "classname": "S.S.3.C",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:06:12.122Z",
+    "updatedAt": "2024-12-12T13:06:12.122Z",
+    "__v": 0
+  },
+  {
+    "_id": "675adfd95a85ec00099bc3a3",
+    "name": "Chemistry",
+    "teacher": "Mrs Christianah Daramola ",
+    "classname": "S.S.1.S",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:06:33.633Z",
+    "updatedAt": "2024-12-12T13:06:33.633Z",
+    "__v": 0
+  },
+  {
+    "_id": "675adfe45a85ec00099bc3a8",
+    "name": "Chemistry",
+    "teacher": "Mrs Christianah Daramola ",
+    "classname": "S.S.2.S",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:06:44.301Z",
+    "updatedAt": "2024-12-12T13:06:44.301Z",
+    "__v": 0
+  },
+  {
+    "_id": "675adfeb5a85ec00099bc3ad",
+    "name": "Chemistry",
+    "teacher": "Mrs Christianah Daramola ",
+    "classname": "S.S.3.S",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:06:51.574Z",
+    "updatedAt": "2024-12-12T13:06:51.574Z",
+    "__v": 0
+  },
+  {
+    "_id": "675ae00b5a85ec00099bc3b4",
+    "name": "Mathematics",
+    "teacher": "Mr Samuel Olorunsola ",
+    "classname": "S.S.1.S",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:07:23.848Z",
+    "updatedAt": "2024-12-12T13:07:23.848Z",
+    "__v": 0
+  },
+  {
+    "_id": "675ae02a8cdfc90003c8a429",
+    "name": "Mathematics",
+    "teacher": "Mr Samuel Olorunsola ",
+    "classname": "S.S.1.A",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:07:54.104Z",
+    "updatedAt": "2024-12-12T13:07:54.104Z",
+    "__v": 0
+  },
+  {
+    "_id": "675ae0a3e2e4c400037e307b",
+    "name": "English Language",
+    "teacher": "Mr Eyioko David",
+    "classname": "S.S.1.A",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:09:55.658Z",
+    "updatedAt": "2024-12-12T13:09:55.658Z",
+    "__v": 0
+  },
+  {
+    "_id": "675ae0aae2e4c400037e3080",
+    "name": "English Language",
+    "teacher": "Mr Eyioko David",
+    "classname": "S.S.1.S",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:10:02.158Z",
+    "updatedAt": "2024-12-12T13:10:02.158Z",
+    "__v": 0
+  },
+  {
+    "_id": "675ae0b2e2e4c400037e3085",
+    "name": "English Language",
+    "teacher": "Mr Eyioko David",
+    "classname": "S.S.1.C",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:10:10.061Z",
+    "updatedAt": "2024-12-12T13:10:10.061Z",
+    "__v": 0
+  },
+  {
+    "_id": "675ae0dbe2e4c400037e308f",
+    "name": "English Language ",
+    "teacher": "Mr Eyioko David",
+    "classname": "S.S.2.C",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:10:51.987Z",
+    "updatedAt": "2024-12-12T13:10:51.987Z",
+    "__v": 0
+  },
+  {
+    "_id": "675ae0e8e2e4c400037e3094",
+    "name": "English Language ",
+    "teacher": "Mr Eyioko David",
+    "classname": "S.S.2.S",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:11:04.389Z",
+    "updatedAt": "2024-12-12T13:11:04.389Z",
+    "__v": 0
+  },
+  {
+    "_id": "675ae0f5e2e4c400037e3099",
+    "name": "English Language ",
+    "teacher": "Mr Eyioko David",
+    "classname": "S.S.2.A",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:11:17.936Z",
+    "updatedAt": "2024-12-12T13:11:17.936Z",
+    "__v": 0
+  },
+  {
+    "_id": "675ae104e2e4c400037e309e",
+    "name": "English Language ",
+    "teacher": "Mr Eyioko David",
+    "classname": "S.S.3.A",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:11:32.901Z",
+    "updatedAt": "2024-12-12T13:11:32.901Z",
+    "__v": 0
+  },
+  {
+    "_id": "675ae10ee2e4c400037e30a3",
+    "name": "English Language ",
+    "teacher": "Mr Eyioko David",
+    "classname": "S.S.3.S",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:11:42.297Z",
+    "updatedAt": "2024-12-12T13:11:42.297Z",
+    "__v": 0
+  },
+  {
+    "_id": "675ae11de2e4c400037e30a8",
+    "name": "English Language ",
+    "teacher": "Mr Eyioko David",
+    "classname": "S.S.3.C",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:11:57.161Z",
+    "updatedAt": "2024-12-12T13:11:57.161Z",
+    "__v": 0
+  },
+  {
+    "_id": "675ae150e2e4c400037e30ad",
+    "name": "Physics",
+    "teacher": "Mr Samuel Olorunsola ",
+    "classname": "S.S.1.S",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:12:48.001Z",
+    "updatedAt": "2024-12-12T13:14:15.690Z",
+    "__v": 0
+  },
+  {
+    "_id": "675ae15ae2e4c400037e30b2",
+    "name": "Physics",
+    "teacher": "Mr Samuel Olorunsola ",
+    "classname": "S.S.2.S",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:12:58.675Z",
+    "updatedAt": "2024-12-12T13:15:04.490Z",
+    "__v": 0
+  },
+  {
+    "_id": "675ae169e2e4c400037e30b7",
+    "name": "Physics",
+    "teacher": "Mr Samuel Olorunsola ",
+    "classname": "S.S.3.S",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:13:13.140Z",
+    "updatedAt": "2024-12-12T13:16:33.834Z",
+    "__v": 0
+  },
+  {
+    "_id": "675ae270e51ffc00090877c0",
+    "name": "Civic Education",
+    "teacher": "Mr Echere Leonard",
+    "classname": "S.S.1.A",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:17:36.247Z",
+    "updatedAt": "2024-12-12T13:17:36.247Z",
+    "__v": 0
+  },
+  {
+    "_id": "675ae278e51ffc00090877c5",
+    "name": "Civic Education",
+    "teacher": "Mr Echere Leonard",
+    "classname": "S.S.1.S",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:17:44.833Z",
+    "updatedAt": "2024-12-12T13:17:44.833Z",
+    "__v": 0
+  },
+  {
+    "_id": "675ae283e51ffc00090877ca",
+    "name": "Civic Education",
+    "teacher": "Mr Echere Leonard",
+    "classname": "S.S.1.C",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:17:55.175Z",
+    "updatedAt": "2024-12-12T13:17:55.175Z",
+    "__v": 0
+  },
+  {
+    "_id": "675ae28be51ffc00090877d1",
+    "name": "Civic Education",
+    "teacher": "Mr Echere Leonard",
+    "classname": "S.S.2.C",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:18:03.082Z",
+    "updatedAt": "2024-12-12T13:18:03.082Z",
+    "__v": 0
+  },
+  {
+    "_id": "675ae2935a85ec00099bc3c8",
+    "name": "Civic Education",
+    "teacher": "Mr Echere Leonard",
+    "classname": "S.S.2.S",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:18:11.012Z",
+    "updatedAt": "2024-12-12T13:18:11.012Z",
+    "__v": 0
+  },
+  {
+    "_id": "675ae2a5f6d2a9000379e2cf",
+    "name": "Civic Education",
+    "teacher": "Mr Echere Leonard",
+    "classname": "S.S.3.A",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:18:29.955Z",
+    "updatedAt": "2024-12-12T13:18:29.955Z",
+    "__v": 0
+  },
+  {
+    "_id": "675ae2aef6d2a9000379e2d4",
+    "name": "Civic Education",
+    "teacher": "Mr Echere Leonard",
+    "classname": "S.S.3.S",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:18:38.614Z",
+    "updatedAt": "2024-12-12T13:18:38.614Z",
+    "__v": 0
+  },
+  {
+    "_id": "675ae2b6f6d2a9000379e2d9",
+    "name": "Civic Education",
+    "teacher": "Mr Echere Leonard",
+    "classname": "S.S.3.C",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:18:46.585Z",
+    "updatedAt": "2024-12-12T13:18:46.585Z",
+    "__v": 0
+  },
+  {
+    "_id": "675ae49a5a85ec00099bc3d7",
+    "name": "Data Processing",
+    "teacher": "Mr Aka Moses",
+    "classname": "S.S.1.A",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:26:50.595Z",
+    "updatedAt": "2024-12-12T13:26:50.595Z",
+    "__v": 0
+  },
+  {
+    "_id": "675ae4a25a85ec00099bc3dc",
+    "name": "Data Processing",
+    "teacher": "Mr Aka Moses",
+    "classname": "S.S.1.S",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:26:58.743Z",
+    "updatedAt": "2024-12-12T13:26:58.743Z",
+    "__v": 0
+  },
+  {
+    "_id": "675ae4aa5a85ec00099bc3e1",
+    "name": "Data Processing",
+    "teacher": "Mr Aka Moses",
+    "classname": "S.S.1.C",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:27:06.689Z",
+    "updatedAt": "2024-12-12T13:27:06.689Z",
+    "__v": 0
+  },
+  {
+    "_id": "675ae4b15a85ec00099bc3e6",
+    "name": "Data Processing",
+    "teacher": "Mr Aka Moses",
+    "classname": "S.S.2.C",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:27:13.681Z",
+    "updatedAt": "2024-12-12T13:27:13.681Z",
+    "__v": 0
+  },
+  {
+    "_id": "675ae4b95a85ec00099bc3eb",
+    "name": "Data Processing",
+    "teacher": "Mr Aka Moses",
+    "classname": "S.S.2.S",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:27:21.714Z",
+    "updatedAt": "2024-12-12T13:27:21.714Z",
+    "__v": 0
+  },
+  {
+    "_id": "675ae4cb5a85ec00099bc3f8",
+    "name": "Data Processing",
+    "teacher": "Mr Aka Moses",
+    "classname": "S.S.3.A",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:27:39.377Z",
+    "updatedAt": "2024-12-12T13:27:39.377Z",
+    "__v": 0
+  },
+  {
+    "_id": "675ae4d65a85ec00099bc3fd",
+    "name": "Data Processing",
+    "teacher": "Mr Aka Moses",
+    "classname": "S.S.3.S",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:27:50.565Z",
+    "updatedAt": "2024-12-12T13:27:50.565Z",
+    "__v": 0
+  },
+  {
+    "_id": "675ae4df5a85ec00099bc402",
+    "name": "Data Processing",
+    "teacher": "Mr Aka Moses",
+    "classname": "S.S.3.C",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:27:59.605Z",
+    "updatedAt": "2024-12-12T13:27:59.605Z",
+    "__v": 0
+  },
+  {
+    "_id": "675ae53f5a85ec00099bc410",
+    "name": "Agricultural Science",
+    "teacher": "Miss Ali Shekinat",
+    "classname": "S.S.1.A",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:29:35.880Z",
+    "updatedAt": "2024-12-12T13:29:35.880Z",
+    "__v": 0
+  },
+  {
+    "_id": "675ae54871bb390003cb0ba0",
+    "name": "Agricultural Science",
+    "teacher": "Miss Ali Shekinat",
+    "classname": "S.S.1.S",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:29:44.751Z",
+    "updatedAt": "2024-12-12T13:29:44.751Z",
+    "__v": 0
+  },
+  {
+    "_id": "675ae55171bb390003cb0ba5",
+    "name": "Agricultural Science",
+    "teacher": "Miss Ali Shekinat",
+    "classname": "S.S.1.C",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:29:53.705Z",
+    "updatedAt": "2024-12-12T13:29:53.705Z",
+    "__v": 0
+  },
+  {
+    "_id": "675ae55c71bb390003cb0bab",
+    "name": "Agricultural Science",
+    "teacher": "Miss Ali Shekinat",
+    "classname": "S.S.2.S",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:30:04.630Z",
+    "updatedAt": "2024-12-12T13:30:04.630Z",
+    "__v": 0
+  },
+  {
+    "_id": "675ae5e4e2e4c400037e30da",
+    "name": "Technical Drawing ",
+    "teacher": "Mr Samuel Olorunsola ",
+    "classname": "S.S.2.S",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:32:20.654Z",
+    "updatedAt": "2024-12-12T13:32:20.654Z",
+    "__v": 0
+  },
+  {
+    "_id": "675ae6c2f57f6d000356bb42",
+    "name": "Literature in English",
+    "teacher": "Mr Eyioko David",
+    "classname": "S.S.1.A",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:36:02.871Z",
+    "updatedAt": "2024-12-12T13:36:02.871Z",
+    "__v": 0
+  },
+  {
+    "_id": "675ae6cdf57f6d000356bb47",
+    "name": "Literature in English",
+    "teacher": "Mr Eyioko David",
+    "classname": "S.S.2.A",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:36:13.138Z",
+    "updatedAt": "2024-12-12T13:36:13.138Z",
+    "__v": 0
+  },
+  {
+    "_id": "675ae6d6f57f6d000356bb4d",
+    "name": "Literature in English",
+    "teacher": "Mr Eyioko David",
+    "classname": "S.S.3.A",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:36:22.832Z",
+    "updatedAt": "2024-12-12T13:36:22.832Z",
+    "__v": 0
+  },
+  {
+    "_id": "675ae71c152be400032eb37d",
+    "name": "Mathematics ",
+    "teacher": "Mr Samuel Olorunsola ",
+    "classname": "S.S.3.S",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:37:32.339Z",
+    "updatedAt": "2024-12-12T13:37:32.339Z",
+    "__v": 0
+  },
+  {
+    "_id": "675ae7d9e2e4c400037e3107",
+    "name": "Mathematics",
+    "teacher": "Mr Samuel Olorunsola ",
+    "classname": "S.S.3.A",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:40:41.369Z",
+    "updatedAt": "2024-12-12T13:40:41.369Z",
+    "__v": 0
+  },
+  {
+    "_id": "675ae80062f37c00034b6f7c",
+    "name": "Agricultural Science",
+    "teacher": "Miss Ali Shekinat",
+    "classname": "S.S.2.A",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:41:20.101Z",
+    "updatedAt": "2024-12-12T13:41:20.101Z",
+    "__v": 0
+  },
+  {
+    "_id": "675aeb1a00c81e0003ab58ae",
+    "name": "Financial Accounting",
+    "teacher": "Mr Echere Leonard",
+    "classname": "S.S.1.C",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:54:34.674Z",
+    "updatedAt": "2024-12-12T13:54:34.674Z",
+    "__v": 0
+  },
+  {
+    "_id": "675aeb2400c81e0003ab58b3",
+    "name": "Financial Accounting",
+    "teacher": "Mr Echere Leonard",
+    "classname": "S.S.2.C",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:54:44.900Z",
+    "updatedAt": "2024-12-12T13:54:44.900Z",
+    "__v": 0
+  },
+  {
+    "_id": "675aeb2d00c81e0003ab58b8",
+    "name": "Financial Accounting",
+    "teacher": "Mr Echere Leonard",
+    "classname": "S.S.3.C",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:54:53.981Z",
+    "updatedAt": "2024-12-12T13:54:53.981Z",
+    "__v": 0
+  },
+  {
+    "_id": "675aeb6800c81e0003ab58bd",
+    "name": "Office Practice",
+    "teacher": "Mr Echere Leonard",
+    "classname": "S.S.1.C",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:55:52.542Z",
+    "updatedAt": "2024-12-12T13:55:52.542Z",
+    "__v": 0
+  },
+  {
+    "_id": "675aeb7000c81e0003ab58c2",
+    "name": "Office Practice",
+    "teacher": "Mr Echere Leonard",
+    "classname": "S.S.2.C",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T13:56:00.994Z",
+    "updatedAt": "2024-12-12T13:56:00.994Z",
+    "__v": 0
+  },
+  {
+    "_id": "675aef7bfb6e7c0003f7a4f5",
+    "name": "Economics",
+    "teacher": "Mr Adeleye Olasunkanmi",
+    "classname": "S.S.3.S",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T14:13:15.613Z",
+    "updatedAt": "2024-12-12T14:13:15.613Z",
+    "__v": 0
+  },
+  {
+    "_id": "675aef86fb6e7c0003f7a4fa",
+    "name": "Economics",
+    "teacher": "Mr Adeleye Olasunkanmi",
+    "classname": "S.S.3.C",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-12T14:13:26.890Z",
+    "updatedAt": "2024-12-12T14:13:26.890Z",
+    "__v": 0
+  },
+  {
+    "_id": "675b967f70d0e50003cde414",
+    "name": "Government",
+    "teacher": "Mrs Obisesan",
+    "classname": "S.S.3.A",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-13T02:05:51.580Z",
+    "updatedAt": "2024-12-13T02:05:51.580Z",
+    "__v": 0
+  },
+  {
+    "_id": "675b969670d0e50003cde419",
+    "name": "Christian Religious Studies",
+    "teacher": "Mrs Obisesan",
+    "classname": "S.S.3.A",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-13T02:06:14.490Z",
+    "updatedAt": "2024-12-13T02:06:14.490Z",
+    "__v": 0
+  },
+  {
+    "_id": "675b96cddfc79c0003d3c5e4",
+    "name": "Mathematics",
+    "teacher": "Mr Samuel Olorunsola ",
+    "classname": "S.S.3.C",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2024-12-13T02:07:09.210Z",
+    "updatedAt": "2024-12-13T02:07:09.210Z",
+    "__v": 0
+  },
+  {
+    "_id": "6789bb1d48b325000300e03f",
+    "name": "Coding",
+    "teacher": "Hope",
+    "classname": "JS1",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-01-17T02:06:21.701Z",
+    "updatedAt": "2025-01-17T02:06:21.701Z",
+    "__v": 0
+  },
+  {
+    "_id": "6789bb3134004600098993a3",
+    "name": "Coding",
+    "teacher": "Hope",
+    "classname": "JS2",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-01-17T02:06:41.214Z",
+    "updatedAt": "2025-01-17T02:06:41.214Z",
+    "__v": 0
+  },
+  {
+    "_id": "6789bb4248b325000300e046",
+    "name": "Coding",
+    "teacher": "Hope",
+    "classname": "JS3",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-01-17T02:06:58.497Z",
+    "updatedAt": "2025-01-17T02:06:58.497Z",
+    "__v": 0
+  },
+  {
+    "_id": "6789bb4948b325000300e04b",
+    "name": "Coding",
+    "teacher": "Hope",
+    "classname": "S.S.1.A",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-01-17T02:07:05.390Z",
+    "updatedAt": "2025-01-17T02:07:05.390Z",
+    "__v": 0
+  },
+  {
+    "_id": "6789bb4d48b325000300e050",
+    "name": "Coding",
+    "teacher": "Hope",
+    "classname": "S.S.1.S",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-01-17T02:07:09.839Z",
+    "updatedAt": "2025-01-17T02:07:09.839Z",
+    "__v": 0
+  },
+  {
+    "_id": "6789bb5348b325000300e055",
+    "name": "Coding",
+    "teacher": "Hope",
+    "classname": "S.S.1.C",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-01-17T02:07:15.289Z",
+    "updatedAt": "2025-01-17T02:07:15.289Z",
+    "__v": 0
+  },
+  {
+    "_id": "6789bb5748b325000300e05a",
+    "name": "Coding",
+    "teacher": "Hope",
+    "classname": "S.S.2.C",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-01-17T02:07:19.933Z",
+    "updatedAt": "2025-01-17T02:07:19.933Z",
+    "__v": 0
+  },
+  {
+    "_id": "6789bb5d48b325000300e05f",
+    "name": "Coding",
+    "teacher": "Hope",
+    "classname": "S.S.2.S",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-01-17T02:07:25.742Z",
+    "updatedAt": "2025-01-17T02:07:25.742Z",
+    "__v": 0
+  },
+  {
+    "_id": "6789bb6348b325000300e064",
+    "name": "Coding",
+    "teacher": "Hope",
+    "classname": "S.S.2.A",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-01-17T02:07:31.364Z",
+    "updatedAt": "2025-01-17T02:07:31.364Z",
+    "__v": 0
+  },
+  {
+    "_id": "6789bb6748b325000300e069",
+    "name": "Coding",
+    "teacher": "Hope",
+    "classname": "S.S.3.A",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-01-17T02:07:35.501Z",
+    "updatedAt": "2025-01-17T02:07:35.501Z",
+    "__v": 0
+  },
+  {
+    "_id": "6789bb6d48b325000300e06e",
+    "name": "Coding",
+    "teacher": "Hope",
+    "classname": "S.S.3.S",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-01-17T02:07:41.196Z",
+    "updatedAt": "2025-01-17T02:07:41.196Z",
+    "__v": 0
+  },
+  {
+    "_id": "6789bb7248b325000300e073",
+    "name": "Coding",
+    "teacher": "Hope",
+    "classname": "S.S.3.C",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-01-17T02:07:46.097Z",
+    "updatedAt": "2025-01-17T02:07:46.097Z",
+    "__v": 0
+  },
+  {
+    "_id": "67a673961d3d09ac013ad1ac",
+    "name": "Mathematics",
+    "teacher": "Mr Samuel Olorunsola ",
+    "classname": "JAMB",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-02-07T20:56:54.140Z",
+    "updatedAt": "2025-02-07T20:56:54.140Z",
+    "__v": 0
+  },
+  {
+    "_id": "67a673b11d3d09ac013ad1bc",
+    "name": "English",
+    "teacher": "Mrs Christianah Daramola ",
+    "classname": "JAMB",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-02-07T20:57:21.893Z",
+    "updatedAt": "2025-02-07T20:57:21.893Z",
+    "__v": 0
+  },
+  {
+    "_id": "67a673bc1d3d09ac013ad1c1",
+    "name": "Physics",
+    "teacher": "Mrs Christianah Daramola ",
+    "classname": "JAMB",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-02-07T20:57:32.279Z",
+    "updatedAt": "2025-02-07T20:57:42.078Z",
+    "__v": 0
+  },
+  {
+    "_id": "67a673d11d3d09ac013ad1c9",
+    "name": "Chemistry",
+    "teacher": "Mrs Christianah Daramola ",
+    "classname": "JAMB",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-02-07T20:57:53.585Z",
+    "updatedAt": "2025-02-07T20:57:53.585Z",
+    "__v": 0
+  },
+  {
+    "_id": "67a673e51d3d09ac013ad1ce",
+    "name": "Biology",
+    "teacher": "Mrs Christianah Daramola ",
+    "classname": "JAMB",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-02-07T20:58:13.669Z",
+    "updatedAt": "2025-02-07T20:58:13.669Z",
+    "__v": 0
+  },
+  {
+    "_id": "67a673ed1d3d09ac013ad1d3",
+    "name": "CRS",
+    "teacher": "Mrs Christianah Daramola ",
+    "classname": "JAMB",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-02-07T20:58:21.753Z",
+    "updatedAt": "2025-02-07T20:58:21.753Z",
+    "__v": 0
+  },
+  {
+    "_id": "67a7306dda142edb67e03729",
+    "name": "Government",
+    "teacher": "Mr Akinsola Aroba",
+    "classname": "JAMB",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-02-08T10:22:37.900Z",
+    "updatedAt": "2025-02-08T10:22:37.900Z",
+    "__v": 0
+  },
+  {
+    "_id": "67f408831a751d0003b5ef50",
+    "name": "Geography",
+    "teacher": "Miss Osawe Precious ",
+    "classname": "S.S.1.S",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-04-07T17:16:51.510Z",
+    "updatedAt": "2025-04-07T17:16:51.510Z",
+    "__v": 0
+  },
+  {
+    "_id": "67f4089e1a751d0003b5ef55",
+    "name": "Marketing",
+    "teacher": "Mr Victor ",
+    "classname": "S.S.1.S",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-04-07T17:17:18.161Z",
+    "updatedAt": "2025-04-07T17:17:18.161Z",
+    "__v": 0
+  },
+  {
+    "_id": "67f408af1a751d0003b5ef5a",
+    "name": "Marketing",
+    "teacher": "Mr Victor ",
+    "classname": "S.S.1.A",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-04-07T17:17:35.185Z",
+    "updatedAt": "2025-04-07T17:17:35.185Z",
+    "__v": 0
+  },
+  {
+    "_id": "67f408afaad52c000380df15",
+    "name": "Marketing",
+    "teacher": "Mr Victor ",
+    "classname": "S.S.1.A",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-04-07T17:17:35.536Z",
+    "updatedAt": "2025-04-07T17:17:35.536Z",
+    "__v": 0
+  },
+  {
+    "_id": "67f408b9aad52c000380df1b",
+    "name": "Marketing",
+    "teacher": "Mr Victor ",
+    "classname": "S.S.1.C",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-04-07T17:17:45.054Z",
+    "updatedAt": "2025-04-07T17:17:45.054Z",
+    "__v": 0
+  },
+  {
+    "_id": "67f408c8aad52c000380df20",
+    "name": "Geography",
+    "teacher": "Miss Osawe Precious ",
+    "classname": "S.S.2.C",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-04-07T17:18:00.730Z",
+    "updatedAt": "2025-04-07T17:18:00.730Z",
+    "__v": 0
+  },
+  {
+    "_id": "67f408d1aad52c000380df25",
+    "name": "Geography",
+    "teacher": "Miss Osawe Precious ",
+    "classname": "S.S.2.S",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-04-07T17:18:09.735Z",
+    "updatedAt": "2025-04-07T17:18:09.735Z",
+    "__v": 0
+  },
+  {
+    "_id": "67f408daaad52c000380df2a",
+    "name": "Geography",
+    "teacher": "Miss Osawe Precious ",
+    "classname": "S.S.2.A",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-04-07T17:18:18.546Z",
+    "updatedAt": "2025-04-07T17:18:18.546Z",
+    "__v": 0
+  },
+  {
+    "_id": "67f4eccd345ef70003968ecc",
+    "name": "History",
+    "teacher": "Miss Osawe Precious ",
+    "classname": "JS1",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-04-08T09:30:53.580Z",
+    "updatedAt": "2025-04-08T09:30:53.580Z",
+    "__v": 0
+  },
+  {
+    "_id": "67f4ecdc345ef70003968ed1",
+    "name": "Cultural and Creative Arts ",
+    "teacher": "Miss Osawe Precious ",
+    "classname": "JS1",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-04-08T09:31:08.313Z",
+    "updatedAt": "2025-04-08T09:31:08.313Z",
+    "__v": 0
+  },
+  {
+    "_id": "67f4ece2345ef70003968ed6",
+    "name": "Cultural and Creative Arts ",
+    "teacher": "Miss Osawe Precious ",
+    "classname": "JS2",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-04-08T09:31:14.918Z",
+    "updatedAt": "2025-04-08T09:31:14.918Z",
+    "__v": 0
+  },
+  {
+    "_id": "67f4ecfa345ef70003968edb",
+    "name": "History",
+    "teacher": "Miss Osawe Precious ",
+    "classname": "JS2",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-04-08T09:31:38.452Z",
+    "updatedAt": "2025-04-08T09:31:38.452Z",
+    "__v": 0
+  },
+  {
+    "_id": "67f5019c6ef3e10003e69f21",
+    "name": "Information Technology ",
+    "teacher": "Mr Aka Moses",
+    "classname": "JS1",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-04-08T10:59:40.483Z",
+    "updatedAt": "2025-04-08T10:59:40.483Z",
+    "__v": 0
+  },
+  {
+    "_id": "67f501a36ef3e10003e69f26",
+    "name": "Information Technology ",
+    "teacher": "Mr Aka Moses",
+    "classname": "JS2",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-04-08T10:59:47.096Z",
+    "updatedAt": "2025-04-08T10:59:47.096Z",
+    "__v": 0
+  },
+  {
+    "_id": "67f501b36ef3e10003e69f2b",
+    "name": "Physical and Health Education ",
+    "teacher": "Mr Aka Moses",
+    "classname": "JS2",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-04-08T11:00:03.985Z",
+    "updatedAt": "2025-04-08T11:00:03.985Z",
+    "__v": 0
+  },
+  {
+    "_id": "67f501de505e100003093184",
+    "name": "Physical and Health Education ",
+    "teacher": "Mr Aka Moses",
+    "classname": "JS1",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-04-08T11:00:46.332Z",
+    "updatedAt": "2025-04-08T11:00:46.332Z",
+    "__v": 0
+  },
+  {
+    "_id": "67f5093fbdf1710003fc7280",
+    "name": "Mathematics",
+    "teacher": "Mr Adeleye Olasunkanmi",
+    "classname": "JS1",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-04-08T11:32:15.778Z",
+    "updatedAt": "2025-04-08T11:32:15.778Z",
+    "__v": 0
+  },
+  {
+    "_id": "67f5094f5da50500033bd936",
+    "name": "Basic Technology",
+    "teacher": "Mr Adeleye Olasunkanmi",
+    "classname": "JS1",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-04-08T11:32:31.890Z",
+    "updatedAt": "2025-04-08T11:32:31.890Z",
+    "__v": 0
+  },
+  {
+    "_id": "67f510625da50500033bd9ca",
+    "name": "Basic technology",
+    "teacher": "Mr Adeleye Olasunkanmi",
+    "classname": "JS2",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-04-08T12:02:42.069Z",
+    "updatedAt": "2025-04-08T12:02:42.069Z",
+    "__v": 0
+  },
+  {
+    "_id": "67f5106e5da50500033bd9cf",
+    "name": "Mathematics",
+    "teacher": "Mr Adeleye Olasunkanmi",
+    "classname": "JS2",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-04-08T12:02:54.698Z",
+    "updatedAt": "2025-04-08T12:02:54.698Z",
+    "__v": 0
+  },
+  {
+    "_id": "67f7b14ec2986aae908f24f6",
+    "name": "Basic Science",
+    "teacher": "Mr Aka Moses",
+    "classname": "JS3",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-04-10T11:53:50.294Z",
+    "updatedAt": "2025-04-10T11:53:50.294Z",
+    "__v": 0
+  },
+  {
+    "_id": "67f7b16fc2986aae908f24fa",
+    "name": "Mathemetics",
+    "teacher": "Mr Aka Moses",
+    "classname": "JS3",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-04-10T11:54:23.701Z",
+    "updatedAt": "2025-04-10T11:54:23.701Z",
+    "__v": 0
+  },
+  {
+    "_id": "67f7bd106a15c6000461ecf3",
+    "name": "jhghjj",
+    "teacher": "Miss Osawe Precious ",
+    "classname": "S.S.1.C",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-04-10T12:44:00.067Z",
+    "updatedAt": "2025-04-10T12:44:00.067Z",
+    "__v": 0
+  },
+  {
+    "_id": "67f7bd658164d70004112c4b",
+    "name": "jk",
+    "teacher": "Mr Akinsola Aroba",
+    "classname": "S.S.1.A",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-04-10T12:45:25.639Z",
+    "updatedAt": "2025-04-10T12:45:25.639Z",
+    "__v": 0
+  },
+  {
+    "_id": "67f7bdb7008944075110584a",
+    "name": "hghjh",
+    "teacher": "Mr Akinsola Aroba",
+    "classname": "JS3",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-04-10T12:46:47.858Z",
+    "updatedAt": "2025-04-10T12:46:47.858Z",
+    "__v": 0
+  },
+  {
+    "_id": "67f7ca623eedc9000400a3a2",
+    "name": "Basic Technology ",
+    "teacher": "Mr Samuel Olorunsola ",
+    "classname": "JS3",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-04-10T13:40:50.316Z",
+    "updatedAt": "2025-04-10T13:40:50.316Z",
+    "__v": 0
+  },
+  {
+    "_id": "67f7cab8f7650400042b20fe",
+    "name": "Economics",
+    "teacher": "Mr Seyi",
+    "classname": "S.S.2.S",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-04-10T13:42:16.327Z",
+    "updatedAt": "2025-04-10T13:42:16.327Z",
+    "__v": 0
+  },
+  {
+    "_id": "67fd7e9f21bf56000445df67",
+    "name": "Geography",
+    "teacher": "Mr Samuel Olorunsola ",
+    "classname": "S.S.1.A",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-04-14T21:31:11.117Z",
+    "updatedAt": "2025-04-14T21:31:11.117Z",
+    "__v": 0
+  },
+  {
+    "_id": "67fd7ec112723200049ff527",
+    "name": "Geography",
+    "teacher": "Mrs Alake",
+    "classname": "S.S.1.C",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-04-14T21:31:45.793Z",
+    "updatedAt": "2025-04-14T21:31:45.793Z",
+    "__v": 0
+  },
+  {
+    "_id": "682a2543dfd0e900042f7b8c",
+    "name": "Promotional Exam",
+    "teacher": "Hope",
+    "classname": "JS3",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-05-18T18:21:55.412Z",
+    "updatedAt": "2025-05-18T18:21:55.412Z",
+    "__v": 0
+  },
+  {
+    "_id": "68355d6585033200049b2f44",
+    "name": "Civic Education ",
+    "teacher": "Mr Akinsola Aroba",
+    "classname": "S.S.2.A",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-05-27T06:36:21.099Z",
+    "updatedAt": "2025-05-27T06:36:21.099Z",
+    "__v": 0
+  },
+  {
+    "_id": "68355e157f8d4b0004291e42",
+    "name": "Economics ",
+    "teacher": "Mr Adeleye Olasunkanmi",
+    "classname": "S.S.2.A",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-05-27T06:39:17.150Z",
+    "updatedAt": "2025-05-27T06:39:17.150Z",
+    "__v": 0
+  },
+  {
+    "_id": "68829e9acee67c000496e31c",
+    "name": "Biology ",
+    "teacher": "Mrs Christianah Daramola ",
+    "classname": "S.S.2.C",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-07-24T20:59:06.275Z",
+    "updatedAt": "2025-07-24T20:59:06.275Z",
+    "__v": 0
+  },
+  {
+    "_id": "68829ec3e4820a00040b5ebf",
+    "name": "Biology ",
+    "teacher": "Mrs Christianah Daramola ",
+    "classname": "S.S.1.C",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-07-24T20:59:47.661Z",
+    "updatedAt": "2025-07-24T20:59:47.661Z",
+    "__v": 0
+  },
+  {
+    "_id": "68829f2e7d8a09000456ab84",
+    "name": "Biology ",
+    "teacher": "Mrs Christianah Daramola ",
+    "classname": "S.S.1.C",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-07-24T21:01:34.920Z",
+    "updatedAt": "2025-07-24T21:01:34.920Z",
+    "__v": 0
+  },
+  {
+    "_id": "68829fc6a2d7180004ea1550",
+    "name": "Chemistry ",
+    "teacher": "Mrs Christianah Daramola ",
+    "classname": "S.S.2.A",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-07-24T21:04:06.752Z",
+    "updatedAt": "2025-07-24T21:04:06.752Z",
+    "__v": 0
+  },
+  {
+    "_id": "6882a8913224e9000405afe9",
+    "name": "Chemistry ",
+    "teacher": "Mrs Christianah Daramola ",
+    "classname": "S.S.1.C",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-07-24T21:41:37.448Z",
+    "updatedAt": "2025-07-24T21:41:37.448Z",
+    "__v": 0
+  },
+  {
+    "_id": "68a4e0f01d2d6200046ce37d",
+    "name": "Marketing",
+    "teacher": "Mr Aka Moses",
+    "classname": "S.S.2.S",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-08-19T20:39:12.139Z",
+    "updatedAt": "2025-08-19T20:39:12.139Z",
+    "__v": 0
+  },
+  {
+    "_id": "68a4e0f01d2d6200046ce381",
+    "name": "Marketing",
+    "teacher": "Mr Aka Moses",
+    "classname": "S.S.2.S",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-08-19T20:39:12.651Z",
+    "updatedAt": "2025-08-19T20:39:12.651Z",
+    "__v": 0
+  },
+  {
+    "_id": "68aa37153e784300041028c3",
+    "name": "Marketing ",
+    "teacher": "Mrs Alake",
+    "classname": "S.S.2.A",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-08-23T21:48:05.755Z",
+    "updatedAt": "2025-08-23T21:48:05.755Z",
+    "__v": 0
+  },
+  {
+    "_id": "68aa372502523400048f5705",
+    "name": "Marketing ",
+    "teacher": "Mrs Alake",
+    "classname": "S.S.2.S",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-08-23T21:48:21.528Z",
+    "updatedAt": "2025-08-23T21:48:21.528Z",
+    "__v": 0
+  },
+  {
+    "_id": "68aa372e02523400048f5709",
+    "name": "Marketing ",
+    "teacher": "Mrs Alake",
+    "classname": "S.S.2.S",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-08-23T21:48:30.702Z",
+    "updatedAt": "2025-08-23T21:48:30.702Z",
+    "__v": 0
+  },
+  {
+    "_id": "68aa373f02523400048f570e",
+    "name": "Marketing ",
+    "teacher": "Mrs Alake",
+    "classname": "S.S.2.C",
+    "session": "66d053c74a7bd0c8cd84fa02",
+    "createdAt": "2025-08-23T21:48:47.283Z",
+    "updatedAt": "2025-08-23T21:48:47.283Z",
+    "__v": 0
+  },
+  {
+    "_id": "69083cdae2bbc600049ff87e",
+    "name": "Coding",
+    "teacher": "Mr Praise",
+    "classname": "S.S.1.A",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-11-03T05:25:46.294Z",
+    "updatedAt": "2025-11-03T05:25:46.294Z",
+    "__v": 0
+  },
+  {
+    "_id": "69083cdce2bbc600049ff882",
+    "name": "Coding",
+    "teacher": "Mr Praise",
+    "classname": "S.S.1.C",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-11-03T05:25:48.587Z",
+    "updatedAt": "2025-11-03T05:25:48.587Z",
+    "__v": 0
+  },
+  {
+    "_id": "69083cdee2bbc600049ff886",
+    "name": "Coding",
+    "teacher": "Mr Praise",
+    "classname": "S.S.1.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-11-03T05:25:50.970Z",
+    "updatedAt": "2025-11-03T05:25:50.970Z",
+    "__v": 0
+  },
+  {
+    "_id": "69083ce1e2bbc600049ff88a",
+    "name": "Coding",
+    "teacher": "Mr Praise",
+    "classname": "S.S.2.A",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-11-03T05:25:53.684Z",
+    "updatedAt": "2025-11-03T05:25:53.684Z",
+    "__v": 0
+  },
+  {
+    "_id": "69083ce3e2bbc600049ff88e",
+    "name": "Coding",
+    "teacher": "Mr Praise",
+    "classname": "S.S.2.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-11-03T05:25:55.877Z",
+    "updatedAt": "2025-11-03T05:25:55.877Z",
+    "__v": 0
+  },
+  {
+    "_id": "69083ce7e2bbc600049ff892",
+    "name": "Coding",
+    "teacher": "Mr Praise",
+    "classname": "S.S.2.C",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-11-03T05:25:59.257Z",
+    "updatedAt": "2025-11-03T05:25:59.257Z",
+    "__v": 0
+  },
+  {
+    "_id": "69083cebe2bbc600049ff89a",
+    "name": "Coding",
+    "teacher": "Mr Praise",
+    "classname": "S.S.S.3.C",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-11-03T05:26:03.661Z",
+    "updatedAt": "2025-11-03T05:26:03.661Z",
+    "__v": 0
+  },
+  {
+    "_id": "692fb4825ecace298a25b551",
+    "name": "English",
+    "teacher": "Mr Praise",
+    "classname": "S.S.S.3.C",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-03T03:54:42.195Z",
+    "updatedAt": "2025-12-03T03:54:42.195Z",
+    "__v": 0
+  },
+  {
+    "_id": "692fb4db5ecace298a25b561",
+    "name": "English",
+    "teacher": "Mr Praise",
+    "classname": "S.S.3.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-03T03:56:11.989Z",
+    "updatedAt": "2025-12-03T03:56:11.989Z",
+    "__v": 0
+  },
+  {
+    "_id": "693062ffb30c8633cde0494d",
+    "name": "Mathematics",
+    "teacher": "Mr Praise",
+    "classname": "S.S.3.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-03T16:19:11.113Z",
+    "updatedAt": "2025-12-03T16:19:11.113Z",
+    "__v": 0
+  },
+  {
+    "_id": "6930630db30c8633cde04954",
+    "name": "Physics",
+    "teacher": "Mr Praise",
+    "classname": "S.S.3.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-03T16:19:25.329Z",
+    "updatedAt": "2025-12-03T16:19:25.329Z",
+    "__v": 0
+  },
+  {
+    "_id": "69306330b30c8633cde04965",
+    "name": "Government",
+    "teacher": "Mr Praise",
+    "classname": "S.S.S.3.C",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-03T16:20:00.697Z",
+    "updatedAt": "2025-12-03T16:20:00.697Z",
+    "__v": 0
+  },
+  {
+    "_id": "6930634eb30c8633cde04978",
+    "name": "Government",
+    "teacher": "Mr Praise",
+    "classname": "S.S.S.3.C",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-03T16:20:30.130Z",
+    "updatedAt": "2025-12-03T16:20:30.130Z",
+    "__v": 0
+  },
+  {
+    "_id": "69325abf60b0e8b2633241e9",
+    "name": "Coding",
+    "teacher": "Mr Hope",
+    "classname": "S.S.3.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-05T04:08:31.657Z",
+    "updatedAt": "2025-12-05T04:08:31.657Z",
+    "__v": 0
+  },
+  {
+    "_id": "693641c8aef0b498786a225b",
+    "name": "Agricultural Science",
+    "teacher": "Mr Praise",
+    "classname": "S.S.3.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-08T03:11:04.383Z",
+    "updatedAt": "2025-12-08T03:11:04.383Z",
+    "__v": 0
+  },
+  {
+    "_id": "693641d5aef0b498786a2265",
+    "name": "Economics",
+    "teacher": "Mr Praise",
+    "classname": "S.S.3.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-08T03:11:17.139Z",
+    "updatedAt": "2025-12-08T03:11:17.139Z",
+    "__v": 0
+  },
+  {
+    "_id": "693641e5aef0b498786a226f",
+    "name": "Chemistry",
+    "teacher": "Mr Praise",
+    "classname": "S.S.3.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-08T03:11:33.350Z",
+    "updatedAt": "2025-12-08T03:11:33.350Z",
+    "__v": 0
+  },
+  {
+    "_id": "693641f1aef0b498786a2279",
+    "name": "Biology",
+    "teacher": "Mr Praise",
+    "classname": "S.S.3.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-08T03:11:45.456Z",
+    "updatedAt": "2025-12-08T03:11:45.456Z",
+    "__v": 0
+  },
+  {
+    "_id": "693a31327ac64300043fb6a4",
+    "name": "Civic Education",
+    "teacher": "Mr Praise",
+    "classname": "S.S.3.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-11T02:49:22.920Z",
+    "updatedAt": "2025-12-11T02:49:22.920Z",
+    "__v": 0
+  },
+  {
+    "_id": "693a313f541af60004795a8f",
+    "name": "Marketing",
+    "teacher": "Mr Praise",
+    "classname": "S.S.3.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-11T02:49:35.715Z",
+    "updatedAt": "2025-12-11T02:49:35.715Z",
+    "__v": 0
+  },
+  {
+    "_id": "693a314e7ac64300043fb6ad",
+    "name": "Geography",
+    "teacher": "Mr Praise",
+    "classname": "S.S.3.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-11T02:49:50.465Z",
+    "updatedAt": "2025-12-11T02:49:50.465Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a0ef40855e0004327b86",
+    "name": "Mathematics",
+    "teacher": "Mr Olasunkanmi Adeleye",
+    "classname": "JS1",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:36:31.408Z",
+    "updatedAt": "2026-04-21T23:51:23.940Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a0fc40855e0004327b8e",
+    "name": "Mathematics",
+    "teacher": "Mr Olasunkanmi Adeleye",
+    "classname": "JS2",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:36:44.089Z",
+    "updatedAt": "2025-12-18T06:36:44.089Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a1200c21d50004ddbc7e",
+    "name": "Mathematics",
+    "teacher": "Mr Olasunkanmi Adeleye",
+    "classname": "JS3",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:37:20.228Z",
+    "updatedAt": "2025-12-18T06:37:20.228Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a1350c21d50004ddbc83",
+    "name": "English Studies",
+    "teacher": "Mr Josiah",
+    "classname": "JS1",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:37:41.463Z",
+    "updatedAt": "2025-12-18T06:37:41.463Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a1670c21d50004ddbc90",
+    "name": "English Studies",
+    "teacher": "Mr Josiah",
+    "classname": "JS2",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:38:31.675Z",
+    "updatedAt": "2025-12-18T06:38:31.675Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a16e0c21d50004ddbc94",
+    "name": "English Studies",
+    "teacher": "Mr Josiah",
+    "classname": "JS3",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:38:38.478Z",
+    "updatedAt": "2025-12-18T06:38:38.478Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a18c65106c0004e47fbb",
+    "name": "Pre-Vocational Studies",
+    "teacher": "Mrs Emmanuel",
+    "classname": "JS1",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:39:08.425Z",
+    "updatedAt": "2025-12-18T06:39:08.425Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a19365106c0004e47fbf",
+    "name": "Pre-Vocational Studies",
+    "teacher": "Mrs Emmanuel",
+    "classname": "JS2",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:39:15.437Z",
+    "updatedAt": "2025-12-18T06:39:15.437Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a19a65106c0004e47fc3",
+    "name": "Pre-Vocational Studies",
+    "teacher": "Mrs Emmanuel",
+    "classname": "JS3",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:39:22.930Z",
+    "updatedAt": "2025-12-18T06:39:22.930Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a1bfcead08000416a229",
+    "name": "Intermediate Science",
+    "teacher": "Mr Olasunkanmi Adeleye",
+    "classname": "JS1",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:39:59.980Z",
+    "updatedAt": "2026-04-21T23:47:17.814Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a1e60c21d50004ddbc9f",
+    "name": "Basic Science and Technology",
+    "teacher": "Mrs Sekinat Kadiri",
+    "classname": "JS2",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:40:38.667Z",
+    "updatedAt": "2025-12-18T06:40:38.667Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a1f10c21d50004ddbca3",
+    "name": "Basic Science and Technology",
+    "teacher": "Mr Vincent Azulu",
+    "classname": "JS3",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:40:49.608Z",
+    "updatedAt": "2025-12-18T06:40:49.608Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a2110c21d50004ddbca7",
+    "name": "National Values Education",
+    "teacher": "Mrs Nimota Ajenifuja",
+    "classname": "JS3",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:41:21.657Z",
+    "updatedAt": "2025-12-18T06:41:21.657Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a2170c21d50004ddbcab",
+    "name": "National Values Education",
+    "teacher": "Mrs Nimota Ajenifuja",
+    "classname": "JS2",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:41:27.249Z",
+    "updatedAt": "2025-12-18T06:41:27.249Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a21d0c21d50004ddbcaf",
+    "name": "National Values Education",
+    "teacher": "Mrs Nimota Ajenifuja",
+    "classname": "JS1",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:41:33.237Z",
+    "updatedAt": "2025-12-18T06:41:33.237Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a24365106c0004e47fcd",
+    "name": "Cultural and Creative Arts",
+    "teacher": "Mr Kehinde Lasisi",
+    "classname": "JS1",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:42:11.130Z",
+    "updatedAt": "2025-12-18T06:42:11.130Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a24865106c0004e47fd1",
+    "name": "Cultural and Creative Arts",
+    "teacher": "Mr Kehinde Lasisi",
+    "classname": "JS2",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:42:16.102Z",
+    "updatedAt": "2025-12-18T06:42:16.102Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a24c65106c0004e47fd5",
+    "name": "Cultural and Creative Arts",
+    "teacher": "Mr Kehinde Lasisi",
+    "classname": "JS3",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:42:20.632Z",
+    "updatedAt": "2025-12-18T06:42:20.632Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a26265106c0004e47fdd",
+    "name": "Nigerian History",
+    "teacher": "Miss Precious Osawe",
+    "classname": "JS2",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:42:42.919Z",
+    "updatedAt": "2026-04-21T23:59:12.744Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a26865106c0004e47fe1",
+    "name": " Nigerian History",
+    "teacher": "Miss Precious Osawe",
+    "classname": "JS1",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:42:48.748Z",
+    "updatedAt": "2026-04-21T23:50:50.278Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a2970c21d50004ddbcbc",
+    "name": "Business Studies",
+    "teacher": "Miss Precious Osawe",
+    "classname": "JS2",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:43:35.022Z",
+    "updatedAt": "2025-12-18T06:43:35.022Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a2990c21d50004ddbcc0",
+    "name": "Business Studies",
+    "teacher": "Miss Precious Osawe",
+    "classname": "JS3",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:43:37.895Z",
+    "updatedAt": "2025-12-18T06:43:37.895Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a2b10c21d50004ddbcc4",
+    "name": "Yoruba",
+    "teacher": "Mrs Oduniyi Omowunmi",
+    "classname": "JS3",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:44:01.725Z",
+    "updatedAt": "2025-12-18T06:44:01.725Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a2b70c21d50004ddbcc8",
+    "name": "Yoruba",
+    "teacher": "Mrs Oduniyi Omowunmi",
+    "classname": "JS2",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:44:07.597Z",
+    "updatedAt": "2025-12-18T06:44:07.597Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a2bd0c21d50004ddbccc",
+    "name": "Yoruba",
+    "teacher": "Mrs Oduniyi Omowunmi",
+    "classname": "JS1",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:44:13.619Z",
+    "updatedAt": "2025-12-18T06:44:13.619Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a2e365106c0004e47fea",
+    "name": "Christian Religious Studies",
+    "teacher": "Mrs Christiana Obisesan",
+    "classname": "JS1",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:44:51.894Z",
+    "updatedAt": "2025-12-18T06:44:51.894Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a2ea65106c0004e47ff2",
+    "name": "Christian Religious Studies",
+    "teacher": "Mrs Christiana Obisesan",
+    "classname": "JS3",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:44:58.194Z",
+    "updatedAt": "2025-12-18T06:44:58.194Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a30265106c0004e47ffa",
+    "name": "Music",
+    "teacher": "Mr Olatimileyin Music",
+    "classname": "JS1",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:45:22.567Z",
+    "updatedAt": "2025-12-18T06:45:22.567Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a30565106c0004e47ffe",
+    "name": "Music",
+    "teacher": "Mr Olatimileyin Music",
+    "classname": "JS2",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:45:25.657Z",
+    "updatedAt": "2025-12-18T06:45:25.657Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a30965106c0004e48002",
+    "name": "Music",
+    "teacher": "Mr Olatimileyin Music",
+    "classname": "JS3",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:45:29.084Z",
+    "updatedAt": "2025-12-18T06:45:29.084Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a39865106c0004e4800e",
+    "name": "Mathematics",
+    "teacher": "MR. Timileyin Ademola-Sunday",
+    "classname": "S.S.1.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:47:52.516Z",
+    "updatedAt": "2025-12-18T06:47:52.516Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a3ab0c21d50004ddbcdb",
+    "name": "Mathematics",
+    "teacher": "MR. Timileyin Ademola-Sunday",
+    "classname": "S.S.2.A",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:48:11.191Z",
+    "updatedAt": "2025-12-18T06:48:11.191Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a3b00c21d50004ddbcdf",
+    "name": "Mathematics",
+    "teacher": "MR. Timileyin Ademola-Sunday",
+    "classname": "S.S.2.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:48:16.670Z",
+    "updatedAt": "2025-12-18T06:48:16.670Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a3b30c21d50004ddbce3",
+    "name": "Mathematics",
+    "teacher": "MR. Timileyin Ademola-Sunday",
+    "classname": "S.S.2.C",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:48:19.611Z",
+    "updatedAt": "2025-12-18T06:48:19.611Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a3b70c21d50004ddbce7",
+    "name": "Mathematics",
+    "teacher": "MR. Timileyin Ademola-Sunday",
+    "classname": "S.S.3.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:48:23.046Z",
+    "updatedAt": "2025-12-18T06:48:23.046Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a3b90c21d50004ddbceb",
+    "name": "Mathematics",
+    "teacher": "MR. Timileyin Ademola-Sunday",
+    "classname": "S.S.3.A",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:48:25.988Z",
+    "updatedAt": "2025-12-18T06:48:25.988Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a3bd0c21d50004ddbcef",
+    "name": "Mathematics",
+    "teacher": "MR. Timileyin Ademola-Sunday",
+    "classname": "S.S.3.C",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:48:29.771Z",
+    "updatedAt": "2025-12-18T06:48:29.771Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a4000c21d50004ddbcf3",
+    "name": "English Language",
+    "teacher": "Mr Josiah",
+    "classname": "S.S.3.A",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:49:36.884Z",
+    "updatedAt": "2025-12-18T06:49:36.884Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a4030c21d50004ddbcf7",
+    "name": "English Language",
+    "teacher": "Mr Josiah",
+    "classname": "S.S.3.C",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:49:39.519Z",
+    "updatedAt": "2025-12-18T06:49:39.519Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a4070c21d50004ddbcfb",
+    "name": "English Language",
+    "teacher": "Mr Josiah",
+    "classname": "S.S.1.A",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:49:43.704Z",
+    "updatedAt": "2025-12-18T06:49:43.704Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a40a0c21d50004ddbcff",
+    "name": "English Language",
+    "teacher": "Mr Josiah",
+    "classname": "S.S.1.C",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:49:46.346Z",
+    "updatedAt": "2025-12-18T06:49:46.346Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a40e0c21d50004ddbd03",
+    "name": "English Language",
+    "teacher": "Mr Josiah",
+    "classname": "S.S.1.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:49:50.363Z",
+    "updatedAt": "2025-12-18T06:49:50.363Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a4120c21d50004ddbd07",
+    "name": "English Language",
+    "teacher": "Mr Josiah",
+    "classname": "S.S.2.A",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:49:54.060Z",
+    "updatedAt": "2025-12-18T06:49:54.060Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a4160c21d50004ddbd0b",
+    "name": "English Language",
+    "teacher": "Mr Josiah",
+    "classname": "S.S.2.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:49:58.326Z",
+    "updatedAt": "2025-12-18T06:49:58.326Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a41a0c21d50004ddbd0f",
+    "name": "English Language",
+    "teacher": "Mr Josiah",
+    "classname": "S.S.2.C",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:50:02.461Z",
+    "updatedAt": "2025-12-18T06:50:02.461Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a41e0c21d50004ddbd13",
+    "name": "English Language",
+    "teacher": "Mr Josiah",
+    "classname": "S.S.3.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:50:06.723Z",
+    "updatedAt": "2025-12-18T06:50:06.723Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a475cead08000416a244",
+    "name": "Civic Education",
+    "teacher": "Mr Kehinde Lasisi",
+    "classname": "S.S.1.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:51:33.975Z",
+    "updatedAt": "2025-12-18T06:51:33.975Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a49a65106c0004e48016",
+    "name": "Civic Education",
+    "teacher": "Mr Kehinde Lasisi",
+    "classname": "S.S.1.C",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:52:10.148Z",
+    "updatedAt": "2025-12-18T06:52:10.148Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a4a065106c0004e4801e",
+    "name": "Civic Education",
+    "teacher": "Mr Kehinde Lasisi",
+    "classname": "S.S.2.A",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:52:16.769Z",
+    "updatedAt": "2025-12-18T06:52:16.769Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a4a265106c0004e48022",
+    "name": "Civic Education",
+    "teacher": "Mr Kehinde Lasisi",
+    "classname": "S.S.2.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:52:18.937Z",
+    "updatedAt": "2025-12-18T06:52:18.937Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a4a665106c0004e48026",
+    "name": "Civic Education",
+    "teacher": "Mr Kehinde Lasisi",
+    "classname": "S.S.2.C",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:52:22.849Z",
+    "updatedAt": "2025-12-18T06:52:22.849Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a4ac65106c0004e4802a",
+    "name": "Civic Education",
+    "teacher": "Mrs Emmanuel",
+    "classname": "S.S.3.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:52:28.828Z",
+    "updatedAt": "2025-12-18T06:52:28.828Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a4b165106c0004e4802e",
+    "name": "Civic Education",
+    "teacher": "Mrs Emmanuel",
+    "classname": "S.S.3.A",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:52:33.224Z",
+    "updatedAt": "2025-12-18T06:52:33.224Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a4b465106c0004e48032",
+    "name": "Civic Education",
+    "teacher": "Mrs Emmanuel",
+    "classname": "S.S.3.C",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:52:36.552Z",
+    "updatedAt": "2025-12-18T06:52:36.552Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a4cc65106c0004e48036",
+    "name": "Economics",
+    "teacher": "Mr Vincent Azulu",
+    "classname": "S.S.1.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:53:00.102Z",
+    "updatedAt": "2025-12-18T06:53:00.102Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a4ce65106c0004e4803a",
+    "name": "Economics",
+    "teacher": "Mr Vincent Azulu",
+    "classname": "S.S.1.C",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:53:02.977Z",
+    "updatedAt": "2025-12-18T06:53:02.977Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a4d265106c0004e4803e",
+    "name": "Economics",
+    "teacher": "Mr Vincent Azulu",
+    "classname": "S.S.1.A",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:53:06.060Z",
+    "updatedAt": "2025-12-18T06:53:06.060Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a4d565106c0004e48042",
+    "name": "Economics",
+    "teacher": "Mr Vincent Azulu",
+    "classname": "S.S.2.A",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:53:09.627Z",
+    "updatedAt": "2025-12-18T06:53:09.627Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a4d965106c0004e48046",
+    "name": "Economics",
+    "teacher": "Mr Vincent Azulu",
+    "classname": "S.S.2.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:53:13.039Z",
+    "updatedAt": "2025-12-18T06:53:13.039Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a4de65106c0004e4804a",
+    "name": "Economics",
+    "teacher": "Mr Vincent Azulu",
+    "classname": "S.S.2.C",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:53:18.729Z",
+    "updatedAt": "2025-12-18T06:53:18.729Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a4e165106c0004e4804e",
+    "name": "Economics",
+    "teacher": "Mr Vincent Azulu",
+    "classname": "S.S.3.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:53:21.639Z",
+    "updatedAt": "2025-12-18T06:53:21.639Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a4e665106c0004e48052",
+    "name": "Economics",
+    "teacher": "Mr Vincent Azulu",
+    "classname": "S.S.3.A",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:53:26.073Z",
+    "updatedAt": "2025-12-18T06:53:26.073Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a4e865106c0004e48056",
+    "name": "Economics",
+    "teacher": "Mr Vincent Azulu",
+    "classname": "S.S.3.C",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:53:28.711Z",
+    "updatedAt": "2025-12-18T06:53:28.711Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a4f865106c0004e4805a",
+    "name": "Geography",
+    "teacher": "Mr Vincent Azulu",
+    "classname": "S.S.3.A",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:53:44.235Z",
+    "updatedAt": "2025-12-18T06:53:44.235Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a4f965106c0004e4805e",
+    "name": "Geography",
+    "teacher": "Mr Vincent Azulu",
+    "classname": "S.S.3.C",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:53:45.874Z",
+    "updatedAt": "2025-12-18T06:53:45.874Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a4ff65106c0004e48062",
+    "name": "Geography",
+    "teacher": "Mr Vincent Azulu",
+    "classname": "S.S.1.A",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:53:51.235Z",
+    "updatedAt": "2025-12-18T06:53:51.235Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a50365106c0004e48066",
+    "name": "Geography",
+    "teacher": "Mr Vincent Azulu",
+    "classname": "S.S.1.C",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:53:55.328Z",
+    "updatedAt": "2025-12-18T06:53:55.328Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a50665106c0004e4806a",
+    "name": "Geography",
+    "teacher": "Mr Vincent Azulu",
+    "classname": "S.S.1.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:53:58.766Z",
+    "updatedAt": "2025-12-18T06:53:58.766Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a50965106c0004e4806e",
+    "name": "Geography",
+    "teacher": "Mr Vincent Azulu",
+    "classname": "S.S.2.A",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:54:01.667Z",
+    "updatedAt": "2025-12-18T06:54:01.667Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a50d65106c0004e48072",
+    "name": "Geography",
+    "teacher": "Mr Vincent Azulu",
+    "classname": "S.S.2.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:54:05.863Z",
+    "updatedAt": "2025-12-18T06:54:05.863Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a51065106c0004e48076",
+    "name": "Geography",
+    "teacher": "Mr Vincent Azulu",
+    "classname": "S.S.2.C",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:54:08.551Z",
+    "updatedAt": "2025-12-18T06:54:08.551Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a51365106c0004e4807a",
+    "name": "Geography",
+    "teacher": "Mr Vincent Azulu",
+    "classname": "S.S.3.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:54:11.778Z",
+    "updatedAt": "2025-12-18T06:54:11.778Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a534cead08000416a24c",
+    "name": "Marketing",
+    "teacher": "Mr Kehinde Lasisi",
+    "classname": "S.S.3.A",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:54:44.445Z",
+    "updatedAt": "2025-12-18T06:54:44.445Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a5420c21d50004ddbd1f",
+    "name": "Marketing",
+    "teacher": "Mr Kehinde Lasisi",
+    "classname": "S.S.3.C",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:54:58.803Z",
+    "updatedAt": "2025-12-18T06:54:58.803Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a5460c21d50004ddbd23",
+    "name": "Marketing",
+    "teacher": "Mr Kehinde Lasisi",
+    "classname": "S.S.1.A",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:55:02.524Z",
+    "updatedAt": "2025-12-18T06:55:02.524Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a5490c21d50004ddbd27",
+    "name": "Marketing",
+    "teacher": "Mr Kehinde Lasisi",
+    "classname": "S.S.1.C",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:55:05.949Z",
+    "updatedAt": "2025-12-18T06:55:05.949Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a54c0c21d50004ddbd2b",
+    "name": "Marketing",
+    "teacher": "Mr Kehinde Lasisi",
+    "classname": "S.S.1.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:55:08.788Z",
+    "updatedAt": "2025-12-18T06:55:08.788Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a54f0c21d50004ddbd2f",
+    "name": "Marketing",
+    "teacher": "Mr Kehinde Lasisi",
+    "classname": "S.S.2.A",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:55:11.760Z",
+    "updatedAt": "2025-12-18T06:55:11.760Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a5510c21d50004ddbd33",
+    "name": "Marketing",
+    "teacher": "Mr Kehinde Lasisi",
+    "classname": "S.S.2.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:55:13.943Z",
+    "updatedAt": "2025-12-18T06:55:13.943Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a5540c21d50004ddbd37",
+    "name": "Marketing",
+    "teacher": "Mr Kehinde Lasisi",
+    "classname": "S.S.2.C",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:55:16.532Z",
+    "updatedAt": "2025-12-18T06:55:16.532Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a5570c21d50004ddbd3b",
+    "name": "Marketing",
+    "teacher": "Mr Kehinde Lasisi",
+    "classname": "S.S.3.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:55:19.995Z",
+    "updatedAt": "2025-12-18T06:55:19.995Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a57b0c21d50004ddbd3f",
+    "name": "Literature-in-English",
+    "teacher": "Mr Josiah",
+    "classname": "S.S.3.A",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:55:55.589Z",
+    "updatedAt": "2025-12-18T06:55:55.589Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a57e0c21d50004ddbd43",
+    "name": "Literature-in-English",
+    "teacher": "Mr Josiah",
+    "classname": "S.S.2.A",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:55:58.214Z",
+    "updatedAt": "2025-12-18T06:55:58.214Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a5850c21d50004ddbd47",
+    "name": "Literature-in-English",
+    "teacher": "Mr Josiah",
+    "classname": "S.S.1.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:56:05.082Z",
+    "updatedAt": "2025-12-18T06:56:05.082Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a5880c21d50004ddbd4b",
+    "name": "Literature-in-English",
+    "teacher": "Mr Josiah",
+    "classname": "S.S.1.A",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:56:08.240Z",
+    "updatedAt": "2025-12-18T06:56:08.240Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943a5be65106c0004e48087",
+    "name": "Government",
+    "teacher": "Mrs Christiana Obisesan",
+    "classname": "S.S.1.A",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T06:57:02.572Z",
+    "updatedAt": "2025-12-18T06:57:02.572Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943aa55f5a7fd000431de28",
+    "name": "Government",
+    "teacher": "Mrs Christiana Obisesan",
+    "classname": "S.S.1.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T07:16:37.673Z",
+    "updatedAt": "2025-12-18T07:16:37.673Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943ab3cf5a7fd000431de2e",
+    "name": "Government",
+    "teacher": "Mrs Christiana Obisesan",
+    "classname": "S.S.2.A",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T07:20:28.229Z",
+    "updatedAt": "2025-12-18T07:20:28.229Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943ab4bf5a7fd000431de33",
+    "name": "Government",
+    "teacher": "Mrs Christiana Obisesan",
+    "classname": "S.S.2.C",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T07:20:43.497Z",
+    "updatedAt": "2025-12-18T07:20:43.497Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943ab4ff5a7fd000431de37",
+    "name": "Government",
+    "teacher": "Mrs Christiana Obisesan",
+    "classname": "S.S.3.A",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T07:20:47.850Z",
+    "updatedAt": "2025-12-18T07:20:47.850Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943ab53f5a7fd000431de3b",
+    "name": "Government",
+    "teacher": "Mrs Christiana Obisesan",
+    "classname": "S.S.3.C",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T07:20:51.444Z",
+    "updatedAt": "2025-12-18T07:20:51.444Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943ab69f5a7fd000431de3f",
+    "name": "Christian Religious Studies",
+    "teacher": "Mrs Christiana Obisesan",
+    "classname": "S.S.3.A",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T07:21:13.753Z",
+    "updatedAt": "2025-12-18T07:21:13.753Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943ab6bf5a7fd000431de43",
+    "name": "Christian Religious Studies",
+    "teacher": "Mrs Christiana Obisesan",
+    "classname": "S.S.2.A",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T07:21:15.851Z",
+    "updatedAt": "2025-12-18T07:21:15.851Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943ab70f5a7fd000431de47",
+    "name": "Christian Religious Studies",
+    "teacher": "Mrs Christiana Obisesan",
+    "classname": "S.S.1.A",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T07:21:20.895Z",
+    "updatedAt": "2025-12-18T07:21:20.895Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943ab74f5a7fd000431de4b",
+    "name": "Christian Religious Studies",
+    "teacher": "Mrs Christiana Obisesan",
+    "classname": "S.S.1.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T07:21:24.137Z",
+    "updatedAt": "2025-12-18T07:21:24.137Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943ab9bf5a7fd000431de57",
+    "name": "Chemistry",
+    "teacher": "Mrs Christianah Daramola",
+    "classname": "S.S.2.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T07:22:03.104Z",
+    "updatedAt": "2025-12-18T07:22:03.104Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943ab9ff5a7fd000431de5b",
+    "name": "Chemistry",
+    "teacher": "Mrs Christianah Daramola",
+    "classname": "S.S.3.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T07:22:07.260Z",
+    "updatedAt": "2025-12-18T07:22:07.260Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943aba6f5a7fd000431de5f",
+    "name": "Biology",
+    "teacher": "Mrs Christianah Daramola",
+    "classname": "S.S.3.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T07:22:14.472Z",
+    "updatedAt": "2025-12-18T07:22:14.472Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943abaaf5a7fd000431de63",
+    "name": "Biology",
+    "teacher": "Mrs Christianah Daramola",
+    "classname": "S.S.2.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T07:22:18.433Z",
+    "updatedAt": "2025-12-18T07:22:18.433Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943abbdf5a7fd000431de67",
+    "name": "Physics",
+    "teacher": "MR. Timileyin Ademola-Sunday",
+    "classname": "S.S.2.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T07:22:37.353Z",
+    "updatedAt": "2025-12-18T07:22:37.353Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943abc6f5a7fd000431de6b",
+    "name": "Physics",
+    "teacher": "MR. Timileyin Ademola-Sunday",
+    "classname": "S.S.3.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T07:22:46.528Z",
+    "updatedAt": "2025-12-18T07:22:46.528Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943abc9f5a7fd000431de6f",
+    "name": "Physics",
+    "teacher": "MR. Timileyin Ademola-Sunday",
+    "classname": "S.S.1.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T07:22:49.994Z",
+    "updatedAt": "2025-12-18T07:22:49.994Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943abe83523fa0004ae1014",
+    "name": "Financial Accounting",
+    "teacher": "Mr Daniel",
+    "classname": "S.S.2.C",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T07:23:20.589Z",
+    "updatedAt": "2025-12-18T07:23:20.589Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943abf5f5a7fd000431de75",
+    "name": "Financial Accounting",
+    "teacher": "Mr Daniel",
+    "classname": "S.S.3.C",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T07:23:33.872Z",
+    "updatedAt": "2025-12-18T07:23:33.872Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943abf9f5a7fd000431de79",
+    "name": "Financial Accounting",
+    "teacher": "Mr Daniel",
+    "classname": "S.S.1.C",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T07:23:37.255Z",
+    "updatedAt": "2025-12-18T07:23:37.255Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943abfcf5a7fd000431de7d",
+    "name": "Financial Accounting",
+    "teacher": "Mr Daniel",
+    "classname": "S.S.1.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T07:23:40.272Z",
+    "updatedAt": "2025-12-18T07:23:40.272Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943ac49f5a7fd000431de81",
+    "name": "Commerce",
+    "teacher": "Miss Precious Osawe",
+    "classname": "S.S.1.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T07:24:57.594Z",
+    "updatedAt": "2025-12-18T07:24:57.594Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943ac4df5a7fd000431de85",
+    "name": "Commerce",
+    "teacher": "Miss Precious Osawe",
+    "classname": "S.S.1.C",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T07:25:01.656Z",
+    "updatedAt": "2025-12-18T07:25:01.656Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943ac51f5a7fd000431de89",
+    "name": "Commerce",
+    "teacher": "Miss Precious Osawe",
+    "classname": "S.S.2.C",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T07:25:05.582Z",
+    "updatedAt": "2025-12-18T07:25:05.582Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943ac53f5a7fd000431de8d",
+    "name": "Commerce",
+    "teacher": "Miss Precious Osawe",
+    "classname": "S.S.3.C",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T07:25:07.822Z",
+    "updatedAt": "2025-12-18T07:25:07.822Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943ad2af5a7fd000431deaf",
+    "name": "Agricultural Science",
+    "teacher": "Mrs Sekinat Kadiri",
+    "classname": "S.S.1.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T07:28:42.874Z",
+    "updatedAt": "2025-12-18T07:28:42.874Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943ad3d3523fa0004ae101f",
+    "name": "Agricultural Science",
+    "teacher": "Mrs Sekinat Kadiri",
+    "classname": "S.S.2.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T07:29:01.520Z",
+    "updatedAt": "2025-12-18T07:29:01.520Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943ad403523fa0004ae1023",
+    "name": "Agricultural Science",
+    "teacher": "Mrs Sekinat Kadiri",
+    "classname": "S.S.3.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T07:29:04.818Z",
+    "updatedAt": "2025-12-18T07:29:04.818Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943ad5d3523fa0004ae1027",
+    "name": "Yoruba",
+    "teacher": "Mrs Oduniyi Omowunmi",
+    "classname": "S.S.1.A",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T07:29:33.541Z",
+    "updatedAt": "2025-12-18T07:29:33.541Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943ad5f3523fa0004ae102b",
+    "name": "Yoruba",
+    "teacher": "Mrs Oduniyi Omowunmi",
+    "classname": "S.S.1.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T07:29:35.765Z",
+    "updatedAt": "2025-12-18T07:29:35.765Z",
+    "__v": 0
+  },
+  {
+    "_id": "6943ad80f5a7fd000431deb5",
+    "name": "Mathematics",
+    "teacher": "MR. Timileyin Ademola-Sunday",
+    "classname": "S.S.1.C",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-18T07:30:08.499Z",
+    "updatedAt": "2025-12-18T07:30:08.499Z",
+    "__v": 0
+  },
+  {
+    "_id": "694db3ee67a6c800049da89a",
+    "name": "Nigerian History",
+    "teacher": "Miss Precious Osawe",
+    "classname": "JS3",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2025-12-25T22:00:14.147Z",
+    "updatedAt": "2026-04-21T23:54:32.691Z",
+    "__v": 0
+  },
+  {
+    "_id": "69766c571d45c3a30f1b0445",
+    "name": "Business Studies",
+    "teacher": "Mrs Sekinat Kadiri",
+    "classname": "JS1",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2026-01-25T19:17:46.022Z",
+    "updatedAt": "2026-01-25T19:17:46.022Z",
+    "__v": 0
+  },
+  {
+    "_id": "6984544e4279a3ebe312262f",
+    "name": "Cultural and Heritage Studies",
+    "teacher": "Mr Kehinde Lasisi",
+    "classname": "S.S.1.A",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2026-02-05T08:26:54.978Z",
+    "updatedAt": "2026-02-05T08:26:54.978Z",
+    "__v": 0
+  },
+  {
+    "_id": "698454604279a3ebe3122639",
+    "name": "Cultural and Heritage Studies",
+    "teacher": "Mr Kehinde Lasisi",
+    "classname": "S.S.1.C",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2026-02-05T08:27:12.600Z",
+    "updatedAt": "2026-02-05T08:27:12.600Z",
+    "__v": 0
+  },
+  {
+    "_id": "698454714279a3ebe3122643",
+    "name": "Cultural and Heritage Studies",
+    "teacher": "Mrs Emmanuel",
+    "classname": "S.S.1.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2026-02-05T08:27:29.050Z",
+    "updatedAt": "2026-02-05T08:27:29.050Z",
+    "__v": 0
+  },
+  {
+    "_id": "6985ab634279a3ebe31227f0",
+    "name": "Cultural and Heritage Studies",
+    "teacher": "Mr Vincent Azulu",
+    "classname": "S.S.2.A",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2026-02-06T08:50:43.746Z",
+    "updatedAt": "2026-02-06T08:50:43.746Z",
+    "__v": 0
+  },
+  {
+    "_id": "6985ab764279a3ebe31227fa",
+    "name": "Cultural and Heritage Studies",
+    "teacher": "MR. Timileyin Ademola-Sunday",
+    "classname": "S.S.2.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2026-02-06T08:51:02.385Z",
+    "updatedAt": "2026-02-06T08:51:02.385Z",
+    "__v": 0
+  },
+  {
+    "_id": "6985ab874279a3ebe3122804",
+    "name": "Cultural and Heritage Studies",
+    "teacher": "MR. Timileyin Ademola-Sunday",
+    "classname": "S.S.2.C",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2026-02-06T08:51:19.357Z",
+    "updatedAt": "2026-02-06T08:51:19.357Z",
+    "__v": 0
+  },
+  {
+    "_id": "698541336645e00004a99dbb",
+    "name": "French",
+    "teacher": "Mr Olatimileyin Music",
+    "classname": "JS1",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2026-02-06T01:17:39.610Z",
+    "updatedAt": "2026-02-06T01:17:39.610Z",
+    "__v": 0
+  },
+  {
+    "_id": "698543a967201c000426edc7",
+    "name": "French",
+    "teacher": "Mr Olatimileyin Music",
+    "classname": "JS2",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2026-02-06T01:28:09.313Z",
+    "updatedAt": "2026-02-06T01:28:09.313Z",
+    "__v": 0
+  },
+  {
+    "_id": "698543c367201c000426edcf",
+    "name": "French",
+    "teacher": "Mr Olatimileyin Music",
+    "classname": "JS3",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2026-02-06T01:28:35.647Z",
+    "updatedAt": "2026-02-06T01:28:35.647Z",
+    "__v": 0
+  },
+  {
+    "_id": "6989bf991a35df29bfa0a6b6",
+    "name": "Agricultural Science",
+    "teacher": "Mr Olasunkanmi Adeleye",
+    "classname": "S.S.1.C",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2026-02-09T11:06:01.382Z",
+    "updatedAt": "2026-02-09T11:06:01.382Z",
+    "__v": 0
+  },
+  {
+    "_id": "6989bfae1a35df29bfa0a6c0",
+    "name": "Agricultural Science",
+    "teacher": "Mr Kehinde Lasisi",
+    "classname": "S.S.1.A",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2026-02-09T11:06:22.946Z",
+    "updatedAt": "2026-02-09T11:06:22.946Z",
+    "__v": 0
+  },
+  {
+    "_id": "698aba67c76f1200049369c7",
+    "name": "Digital Technologies",
+    "teacher": "Mr Olasunkanmi Adeleye",
+    "classname": "S.S.1.A",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2026-02-10T04:56:07.498Z",
+    "updatedAt": "2026-04-22T00:00:19.464Z",
+    "__v": 0
+  },
+  {
+    "_id": "698aba72365d620004a6dbb7",
+    "name": "Digital Technologies",
+    "teacher": "Mr Olasunkanmi Adeleye",
+    "classname": "S.S.1.C",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2026-02-10T04:56:18.601Z",
+    "updatedAt": "2026-04-22T00:00:50.190Z",
+    "__v": 0
+  },
+  {
+    "_id": "698aba80365d620004a6dbbe",
+    "name": "Digital Technologies",
+    "teacher": "Mr Kehinde Lasisi",
+    "classname": "S.S.1.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2026-02-10T04:56:32.696Z",
+    "updatedAt": "2026-04-21T23:59:53.105Z",
+    "__v": 0
+  },
+  {
+    "_id": "698aba8c365d620004a6dbc4",
+    "name": "Digital Technologies",
+    "teacher": "Mrs Emmanuel",
+    "classname": "S.S.2.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2026-02-10T04:56:44.519Z",
+    "updatedAt": "2026-04-22T00:01:20.189Z",
+    "__v": 0
+  },
+  {
+    "_id": "698aba97c76f1200049369d1",
+    "name": "Digital Technologies",
+    "teacher": "Mrs Emmanuel",
+    "classname": "S.S.2.A",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2026-02-10T04:56:55.668Z",
+    "updatedAt": "2026-04-22T00:03:32.736Z",
+    "__v": 0
+  },
+  {
+    "_id": "698abaa3365d620004a6dbcb",
+    "name": "Digital Technologies",
+    "teacher": "Mrs Nimota Ajenifuja",
+    "classname": "S.S.2.C",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2026-02-10T04:57:07.822Z",
+    "updatedAt": "2026-04-22T00:01:53.469Z",
+    "__v": 0
+  },
+  {
+    "_id": "698ac1b083f5d300043468b7",
+    "name": "Intermediate Science ",
+    "teacher": "Mrs Nimota Ajenifuja",
+    "classname": "JS2",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2026-02-10T05:27:12.523Z",
+    "updatedAt": "2026-02-10T05:27:12.523Z",
+    "__v": 0
+  },
+  {
+    "_id": "698bfe4b9b7e9f000411be23",
+    "name": "Physical & Health Education",
+    "teacher": "Mr Olasunkanmi Adeleye",
+    "classname": "JS1",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2026-02-11T03:58:03.101Z",
+    "updatedAt": "2026-04-21T23:48:52.853Z",
+    "__v": 0
+  },
+  {
+    "_id": "698bfe569b7e9f000411be27",
+    "name": "Physical & Health Education",
+    "teacher": "Mr Olasunkanmi Adeleye",
+    "classname": "JS2",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2026-02-11T03:58:14.834Z",
+    "updatedAt": "2026-04-21T23:58:43.729Z",
+    "__v": 0
+  },
+  {
+    "_id": "698bfe654470440004fc9ae4",
+    "name": "Physical & Health Education",
+    "teacher": "Mr Olasunkanmi Adeleye",
+    "classname": "JS3",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2026-02-11T03:58:29.285Z",
+    "updatedAt": "2026-04-21T23:54:17.672Z",
+    "__v": 0
+  },
+  {
+    "_id": "698d99213aa326000a65e49f",
+    "name": "Social & Citizenship Studies",
+    "teacher": "Mr Kehinde Lasisi",
+    "classname": "JS1",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2026-02-12T09:10:57.206Z",
+    "updatedAt": "2026-04-21T23:49:26.342Z",
+    "__v": 0
+  },
+  {
+    "_id": "698d9b11f2a4540004357cf0",
+    "name": "Social & Citizenship Studies",
+    "teacher": "Mr Olasunkanmi Adeleye",
+    "classname": "JS2",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2026-02-12T09:19:13.678Z",
+    "updatedAt": "2026-04-21T23:58:55.059Z",
+    "__v": 0
+  },
+  {
+    "_id": "698d9b1af108740004b3e8cd",
+    "name": "Social & Citizenship Studies",
+    "teacher": "Mr Kehinde Lasisi",
+    "classname": "JS3",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2026-02-12T09:19:22.482Z",
+    "updatedAt": "2026-04-21T23:53:49.520Z",
+    "__v": 0
+  },
+  {
+    "_id": "698eda1ad114230004ec8ea3",
+    "name": "Mathematics",
+    "teacher": "Mr Olasunkanmi Adeleye",
+    "classname": "S.S.1.A",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2026-02-13T08:00:26.356Z",
+    "updatedAt": "2026-02-13T08:00:26.356Z",
+    "__v": 0
+  },
+  {
+    "_id": "69e80dabbace4e000454039c",
+    "name": "Digital Technologies",
+    "teacher": "Mr Vincent Azulu",
+    "classname": "JS1",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2026-04-21T23:52:11.994Z",
+    "updatedAt": "2026-04-21T23:52:11.994Z",
+    "__v": 0
+  },
+  {
+    "_id": "69e80dc3bace4e00045403a4",
+    "name": "Digital Technologies",
+    "teacher": "Mr Vincent Azulu",
+    "classname": "JS2",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2026-04-21T23:52:35.451Z",
+    "updatedAt": "2026-04-21T23:52:35.451Z",
+    "__v": 0
+  },
+  {
+    "_id": "69e80dcabace4e00045403a8",
+    "name": "Digital Technologies",
+    "teacher": "Mr Vincent Azulu",
+    "classname": "JS3",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2026-04-21T23:52:42.187Z",
+    "updatedAt": "2026-04-21T23:52:42.187Z",
+    "__v": 0
+  },
+  {
+    "_id": "69e80e690c1c880004bc2bd8",
+    "name": "Intermediate Science",
+    "teacher": "Mrs Sekinat Kadiri",
+    "classname": "JS3",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2026-04-21T23:55:21.475Z",
+    "updatedAt": "2026-04-21T23:55:21.475Z",
+    "__v": 0
+  },
+  {
+    "_id": "69ea072cb028620004fcdcde",
+    "name": "Coding",
+    "teacher": "Mr Hope",
+    "classname": "JS2",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2026-04-23T11:49:00.558Z",
+    "updatedAt": "2026-04-23T11:49:00.558Z",
+    "__v": 0
+  },
+  {
+    "_id": "69efa5714b805300049cc2e5",
+    "name": "Government ",
+    "teacher": "Mrs Christiana Obisesan",
+    "classname": "S.S.1.C",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2026-04-27T18:05:37.280Z",
+    "updatedAt": "2026-04-27T18:05:37.280Z",
+    "__v": 0
+  },
+  {
+    "_id": "69fc1cd84ad91300049c5abe",
+    "name": "Further Mathematics",
+    "teacher": "Mr Salami",
+    "classname": "S.S.1.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2026-05-07T05:02:16.007Z",
+    "updatedAt": "2026-05-07T05:02:16.007Z",
+    "__v": 0
+  },
+  {
+    "_id": "69fc1de456be7000044b0ae5",
+    "name": "Biology",
+    "teacher": "Mrs Christianah Daramola",
+    "classname": "S.S.1.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2026-05-07T05:06:44.008Z",
+    "updatedAt": "2026-05-07T05:06:44.008Z",
+    "__v": 0
+  },
+  {
+    "_id": "69fc1df494304a00046550b7",
+    "name": "Chemistry",
+    "teacher": "Mrs Christianah Daramola",
+    "classname": "S.S.1.S",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2026-05-07T05:07:00.856Z",
+    "updatedAt": "2026-05-07T05:07:00.856Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a5b0cb3eacd420004da0515",
+    "name": "Coding",
+    "teacher": "Mr Hope",
+    "classname": "coding",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2026-07-18T05:18:43.984Z",
+    "updatedAt": "2026-07-18T05:18:43.984Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a5b20b0e64c400004f2df36",
+    "name": "Coding",
+    "teacher": "Mr Hope",
+    "classname": "JS1",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2026-07-18T06:44:00.259Z",
+    "updatedAt": "2026-07-18T06:44:00.259Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a5b20bae64c400004f2df3c",
+    "name": "Coding",
+    "teacher": "Mr Hope",
+    "classname": "JS3",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2026-07-18T06:44:10.710Z",
+    "updatedAt": "2026-07-18T06:44:10.710Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a7a3f6790827e000406a148",
+    "name": "Christian Religious Studies",
+    "teacher": "Mrs Emmanuel",
+    "classname": "JS2",
+    "session": "68f49dee4882731d91019973",
+    "createdAt": "2026-08-10T21:15:19.322Z",
+    "updatedAt": "2026-08-10T21:15:19.322Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b294242f1a0300008397c82",
+    "name": "Mathematics",
+    "teacher": "Mr Adeleye",
+    "classname": "JS1",
+    "session": "6b11221d96befc000785c8ff",
+    "createdAt": "2026-12-21T15:14:10.280Z",
+    "updatedAt": "2026-12-21T15:14:10.280Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b294257f1a0300008397c87",
+    "name": "English Studies",
+    "teacher": "Mrs Shinaayo Akinteye",
+    "classname": "JS1",
+    "session": "6b11221d96befc000785c8ff",
+    "createdAt": "2026-12-21T15:14:31.219Z",
+    "updatedAt": "2026-12-21T15:20:15.707Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b29426bf1a0300008397c8c",
+    "name": "Digital Technologies",
+    "teacher": "Mrs Olasunkanmi Akosile",
+    "classname": "JS1",
+    "session": "6b11221d96befc000785c8ff",
+    "createdAt": "2026-12-21T15:14:51.940Z",
+    "updatedAt": "2026-12-21T15:14:51.940Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b294291f1a0300008397c91",
+    "name": "Nigerian History",
+    "teacher": "Mr Kenny",
+    "classname": "JS1",
+    "session": "6b11221d96befc000785c8ff",
+    "createdAt": "2026-12-21T15:15:29.983Z",
+    "updatedAt": "2026-12-21T15:15:29.983Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2942aef1a0300008397c96",
+    "name": "Business Studies",
+    "teacher": "Osawe Precious",
+    "classname": "JS1",
+    "session": "6b11221d96befc000785c8ff",
+    "createdAt": "2026-12-21T15:15:58.208Z",
+    "updatedAt": "2026-12-21T15:15:58.208Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2942daf1a0300008397c9b",
+    "name": "Cultural and Creative Arts",
+    "teacher": "Mrs Elizabeth Pelumi",
+    "classname": "JS1",
+    "session": "6b11221d96befc000785c8ff",
+    "createdAt": "2026-12-21T15:16:42.005Z",
+    "updatedAt": "2026-12-21T15:16:42.005Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2942e7f1a0300008397ca0",
+    "name": "Intermediate Science",
+    "teacher": "Mrs Ajibodu ",
+    "classname": "JS1",
+    "session": "6b11221d96befc000785c8ff",
+    "createdAt": "2026-12-21T15:16:55.614Z",
+    "updatedAt": "2026-12-21T15:16:55.614Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b294310f1a0300008397ca5",
+    "name": "Christian Religious Studies",
+    "teacher": "Mrs Obisesan Christianah",
+    "classname": "JS1",
+    "session": "6b11221d96befc000785c8ff",
+    "createdAt": "2026-12-21T15:17:36.964Z",
+    "updatedAt": "2026-12-21T15:17:36.964Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b294338f1a0300008397caa",
+    "name": "Social and Citizenship Studies",
+    "teacher": "Mrs Obisesan Christianah",
+    "classname": "JS1",
+    "session": "6b11221d96befc000785c8ff",
+    "createdAt": "2026-12-21T15:18:16.981Z",
+    "updatedAt": "2026-12-21T15:18:16.981Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b294392f1a0300008397caf",
+    "name": "Livestock Farming",
+    "teacher": "Mr Gold",
+    "classname": "JS1",
+    "session": "6b11221d96befc000785c8ff",
+    "createdAt": "2026-12-21T15:19:46.457Z",
+    "updatedAt": "2026-12-21T15:19:46.457Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2947e9ab55c50007ae702b",
+    "name": "Yoruba",
+    "teacher": "Mrs Ajenifuja Nimota",
+    "classname": "JS1",
+    "session": "6b11221d96befc000785c8ff",
+    "createdAt": "2026-12-21T15:38:17.018Z",
+    "updatedAt": "2026-12-21T15:38:17.018Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b294831ab55c50007ae7031",
+    "name": "Mathematics",
+    "teacher": "Mrs Adeleye Olasunkanmi",
+    "classname": "JS2",
+    "session": "6b11221d96befc000785c8ff",
+    "createdAt": "2026-12-21T15:39:29.144Z",
+    "updatedAt": "2026-12-21T15:39:29.144Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b294864a664480008928948",
+    "name": "English Studies",
+    "teacher": "Mrs Shinaayo Akinteye",
+    "classname": "JS2",
+    "session": "6b11221d96befc000785c8ff",
+    "createdAt": "2026-12-21T15:40:20.251Z",
+    "updatedAt": "2026-12-21T15:40:20.251Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b294876a66448000892894d",
+    "name": "Digital Technologies",
+    "teacher": "Mrs Olasunkanmi Akosile",
+    "classname": "JS2",
+    "session": "6b11221d96befc000785c8ff",
+    "createdAt": "2026-12-21T15:40:38.292Z",
+    "updatedAt": "2026-12-21T15:40:38.292Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b29489ca664480008928952",
+    "name": "Social and Citizenship Studies",
+    "teacher": "Mrs Ajenifuja Nimota",
+    "classname": "JS2",
+    "session": "6b11221d96befc000785c8ff",
+    "createdAt": "2026-12-21T15:41:16.994Z",
+    "updatedAt": "2026-12-21T15:41:16.994Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b29497da664480008928963",
+    "name": "Nigerian History",
+    "teacher": "Mr Kenny",
+    "classname": "JS2",
+    "session": "6b11221d96befc000785c8ff",
+    "createdAt": "2026-12-21T15:45:01.461Z",
+    "updatedAt": "2026-12-21T15:45:01.461Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b29499ba664480008928968",
+    "name": "Business Studies",
+    "teacher": "Osawe Precious",
+    "classname": "JS2",
+    "session": "6b11221d96befc000785c8ff",
+    "createdAt": "2026-12-21T15:45:31.042Z",
+    "updatedAt": "2026-12-21T15:45:31.042Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b294d39b75b930008e571fc",
+    "name": "Cultural and Creative Arts",
+    "teacher": "Mrs Elizabeth Pelumi",
+    "classname": "JS2",
+    "session": "6b11221d96befc000785c8ff",
+    "createdAt": "2026-12-21T16:00:57.779Z",
+    "updatedAt": "2026-12-21T16:00:57.779Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b294d52b75b930008e57201",
+    "name": "Intermediate Science",
+    "teacher": "Mrs Ajibodu ",
+    "classname": "JS2",
+    "session": "6b11221d96befc000785c8ff",
+    "createdAt": "2026-12-21T16:01:22.488Z",
+    "updatedAt": "2026-12-21T16:01:22.488Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b294d92b75b930008e57206",
+    "name": "Physical and Health Education",
+    "teacher": "Mrs Ajenifuja Nimota",
+    "classname": "JS2",
+    "session": "6b11221d96befc000785c8ff",
+    "createdAt": "2026-12-21T16:02:26.075Z",
+    "updatedAt": "2026-12-21T16:02:26.075Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b294da1b75b930008e5720b",
+    "name": "Yoruba",
+    "teacher": "Mrs Shinaayo Akinteye",
+    "classname": "JS2",
+    "session": "6b11221d96befc000785c8ff",
+    "createdAt": "2026-12-21T16:02:41.009Z",
+    "updatedAt": "2026-12-21T16:02:41.009Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b295187ef61ae00089913ac",
+    "name": "Mathematics",
+    "teacher": "Mr Adeleye",
+    "classname": "JS3",
+    "session": "6b11221d96befc000785c8ff",
+    "createdAt": "2026-12-21T16:19:19.264Z",
+    "updatedAt": "2026-12-21T16:19:19.264Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2951a8ef61ae00089913b1",
+    "name": "English Studies",
+    "teacher": "Mrs Shinaayo Akinteye",
+    "classname": "JS3",
+    "session": "6b11221d96befc000785c8ff",
+    "createdAt": "2026-12-21T16:19:52.017Z",
+    "updatedAt": "2026-12-21T16:19:52.017Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2951c31400a60007379430",
+    "name": "Cultural and Creative Arts",
+    "teacher": "Mrs Elizabeth Pelumi",
+    "classname": "JS3",
+    "session": "6b11221d96befc000785c8ff",
+    "createdAt": "2026-12-21T16:20:19.876Z",
+    "updatedAt": "2026-12-21T16:20:19.876Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2951d51400a60007379435",
+    "name": "Digital Technologies",
+    "teacher": "Mrs Olasunkanmi Akosile",
+    "classname": "JS3",
+    "session": "6b11221d96befc000785c8ff",
+    "createdAt": "2026-12-21T16:20:37.896Z",
+    "updatedAt": "2026-12-21T16:20:37.896Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2951e61400a6000737943a",
+    "name": "Nigerian History",
+    "teacher": "Mr Kenny",
+    "classname": "JS3",
+    "session": "6b11221d96befc000785c8ff",
+    "createdAt": "2026-12-21T16:20:54.773Z",
+    "updatedAt": "2026-12-21T16:20:54.773Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2952071400a6000737943f",
+    "name": "Social and Citizenship Studies",
+    "teacher": "Mrs Emmanue",
+    "classname": "JS3",
+    "session": "6b11221d96befc000785c8ff",
+    "createdAt": "2026-12-21T16:21:27.599Z",
+    "updatedAt": "2026-12-21T16:21:27.599Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2952211400a60007379444",
+    "name": "Physical and Health Education",
+    "teacher": "Mrs Ajenifuja Nimota",
+    "classname": "JS3",
+    "session": "6b11221d96befc000785c8ff",
+    "createdAt": "2026-12-21T16:21:53.948Z",
+    "updatedAt": "2026-12-21T16:21:53.948Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2952381400a60007379449",
+    "name": "Intermediate Science",
+    "teacher": "Mrs Ajibodu ",
+    "classname": "JS3",
+    "session": "6b11221d96befc000785c8ff",
+    "createdAt": "2026-12-21T16:22:16.249Z",
+    "updatedAt": "2026-12-21T16:22:16.249Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b29524c1400a6000737944e",
+    "name": "Yoruba",
+    "teacher": "Mr Gold",
+    "classname": "JS3",
+    "session": "6b11221d96befc000785c8ff",
+    "createdAt": "2026-12-21T16:22:36.075Z",
+    "updatedAt": "2026-12-21T16:22:36.075Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b29528e1400a60007379453",
+    "name": "Christian and Religious Studies",
+    "teacher": "Mrs Obisesan Christianah",
+    "classname": "JS3",
+    "session": "6b11221d96befc000785c8ff",
+    "createdAt": "2026-12-21T16:23:42.842Z",
+    "updatedAt": "2026-12-21T16:23:42.842Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2952aa1400a60007379458",
+    "name": "Livestock Farming",
+    "teacher": "Mr Gold",
+    "classname": "JS3",
+    "session": "6b11221d96befc000785c8ff",
+    "createdAt": "2026-12-21T16:24:10.459Z",
+    "updatedAt": "2026-12-21T16:24:10.459Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b298b5a0d5fc0000842bb5e",
+    "name": "Christian Religious Studies",
+    "teacher": "Mrs Obisesan Christianah",
+    "classname": "JS2",
+    "session": "6b11221d96befc000785c8ff",
+    "createdAt": "2026-12-21T20:26:02.427Z",
+    "updatedAt": "2026-12-21T20:26:02.427Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2992ad8989ef000733fc9a",
+    "name": "Business Studies",
+    "teacher": "Osawe Precious",
+    "classname": "JS3",
+    "session": "6b11221d96befc000785c8ff",
+    "createdAt": "2026-12-21T20:57:17.763Z",
+    "updatedAt": "2026-12-21T20:57:17.763Z",
+    "__v": 0
+  }
+]
