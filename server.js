@@ -38,7 +38,7 @@ import practicePqRoutes from "./routes/practicePqRoutes.js";
 import { getStudentsByClass } from "./controller/authController.js";
 import authenticateUser from "./middleware/authMiddleware.js";
 import connectDB from "./config/db2.js";
-
+import activateRoute from "./routes/activateRoute.js";
 dotenv.config();
 const app = express();
 connectDB();
@@ -93,7 +93,7 @@ app.use(express.urlencoded({ extended: true }));
 
 app.use("/api/", offlineRoute);
 app.use("/api/", attendanceRoute);
-
+app.use("/api", activateRoute);
 app.use("/api/ad", adRoutes);
 app.use("/api/pins", pinRoute);
 app.use("/api/ad", adRoutes);

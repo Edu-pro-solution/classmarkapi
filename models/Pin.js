@@ -5,6 +5,9 @@ const pinSchema = new mongoose.Schema({
   serial: { type: String, required: true },
   used: { type: Boolean, default: false },
   createdAt: { type: Date, default: Date.now },
+  usedBy: String,
+productKey: String,
+usedAt: Date,
 });
 
 // Uses the "pins" collection. If your existing collection has another name,
